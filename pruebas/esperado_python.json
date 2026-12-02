@@ -1,0 +1,2498 @@
+{
+ "analizar": {
+  "nada": [
+   [],
+   [],
+   [
+    [
+     "MARTA SÁNCHEZ ITURBE",
+     "Nombre",
+     "confirmado",
+     10,
+     30
+    ],
+    [
+     "2024-118374",
+     "Identificador",
+     "confirmado",
+     53,
+     64
+    ]
+   ],
+   [
+    [
+     "12345678Z",
+     "DNI + Identificador",
+     "confirmado",
+     5,
+     14
+    ],
+    [
+     "04/07/1978",
+     "Fecha de nacimiento",
+     "confirmado",
+     61,
+     71
+    ]
+   ],
+   [
+    [
+     "4471902",
+     "Identificador",
+     "confirmado",
+     21,
+     28
+    ]
+   ],
+   [
+    [
+     "C/ Mayor 3, 3ºB, 28013 Madrid",
+     "Dirección",
+     "confirmado",
+     11,
+     40
+    ]
+   ],
+   [
+    [
+     "612 34 56 78",
+     "Teléfono",
+     "confirmado",
+     10,
+     22
+    ],
+    [
+     "marta.sanchez@correo.es",
+     "Email",
+     "confirmado",
+     47,
+     70
+    ]
+   ],
+   [
+    [
+     "28 12345678 42",
+     "Seguridad Social",
+     "probable",
+     20,
+     34
+    ]
+   ],
+   [
+    [
+     "Colegiado 281145872",
+     "Colegiado + Identificador",
+     "confirmado",
+     46,
+     65
+    ]
+   ],
+   [],
+   [],
+   [
+    [
+     "4471902",
+     "Identificador",
+     "confirmado",
+     4,
+     11
+    ]
+   ],
+   [
+    [
+     "4471902",
+     "Identificador",
+     "confirmado",
+     12,
+     19
+    ]
+   ],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [
+    [
+     "X1234567L",
+     "NIE + Identificador",
+     "confirmado",
+     4,
+     13
+    ],
+    [
+     "Y-1234567-X",
+     "NIE",
+     "confirmado",
+     21,
+     32
+    ]
+   ],
+   [
+    [
+     "281234567842",
+     "Seguridad Social",
+     "probable",
+     17,
+     29
+    ],
+    [
+     "28/12345678/42",
+     "Seguridad Social",
+     "probable",
+     32,
+     46
+    ]
+   ],
+   [
+    [
+     "ES91 2100 0418 4502 0005 1332",
+     "IBAN",
+     "confirmado",
+     5,
+     34
+    ]
+   ],
+   [
+    [
+     "ES9121000418450200051332",
+     "IBAN",
+     "confirmado",
+     0,
+     24
+    ]
+   ],
+   [
+    [
+     "AAB123456",
+     "Pasaporte + Identificador",
+     "confirmado",
+     10,
+     19
+    ]
+   ],
+   [
+    [
+     "0034 912345678",
+     "Teléfono",
+     "confirmado",
+     31,
+     45
+    ],
+    [
+     "955 12 34 56",
+     "Teléfono",
+     "confirmado",
+     48,
+     60
+    ]
+   ],
+   [
+    [
+     "955 123 456",
+     "Teléfono",
+     "confirmado",
+     5,
+     16
+    ]
+   ],
+   [
+    [
+     "612345678",
+     "Teléfono",
+     "confirmado",
+     7,
+     16
+    ]
+   ],
+   [
+    [
+     "Oferta de Transportes Pérez, S.L.",
+     "Empresa",
+     "confirmado",
+     0,
+     33
+    ],
+    [
+     "B12345674",
+     "CIF + Identificador",
+     "confirmado",
+     42,
+     51
+    ]
+   ],
+   [
+    [
+     "SUMINISTROS ELÉCTRICOS GARCÍA SL",
+     "Empresa",
+     "confirmado",
+     0,
+     32
+    ]
+   ],
+   [
+    [
+     "Ferretería La Esquina",
+     "Empresa",
+     "confirmado",
+     11,
+     32
+    ]
+   ],
+   [
+    [
+     "4471",
+     "Empresa",
+     "confirmado",
+     9,
+     13
+    ]
+   ],
+   [],
+   [],
+   [
+    [
+     "Ana Torres",
+     "Nombre",
+     "confirmado",
+     5,
+     15
+    ],
+    [
+     "612 34 56 78",
+     "Teléfono",
+     "confirmado",
+     28,
+     40
+    ]
+   ],
+   [
+    [
+     "Grupo Ejemplo Ibérica S.A.U.",
+     "Empresa",
+     "confirmado",
+     0,
+     28
+    ],
+    [
+     "Hermanos López C.B.",
+     "Empresa",
+     "confirmado",
+     31,
+     50
+    ]
+   ],
+   [
+    [
+     "Cooperativa del Campo S.Coop.",
+     "Empresa",
+     "confirmado",
+     0,
+     29
+    ]
+   ],
+   [
+    [
+     "02 1234567 89",
+     "Identificador",
+     "confirmado",
+     26,
+     39
+    ]
+   ],
+   [
+    [
+     "B12345678",
+     "Identificador",
+     "confirmado",
+     5,
+     14
+    ]
+   ],
+   [
+    [
+     ": B-1234567-4",
+     "Identificador + CIF",
+     "confirmado",
+     6,
+     19
+    ]
+   ],
+   [
+    [
+     "B12345674",
+     "CIF",
+     "confirmado",
+     11,
+     20
+    ]
+   ],
+   [],
+   [],
+   [],
+   [
+    [
+     "Luis Gil Mora",
+     "Nombre",
+     "confirmado",
+     12,
+     25
+    ],
+    [
+     "Pedro Ruiz",
+     "Nombre",
+     "confirmado",
+     38,
+     48
+    ]
+   ],
+   [
+    [
+     "Talleres Unidos del Sur",
+     "Empresa",
+     "confirmado",
+     14,
+     37
+    ]
+   ],
+   [
+    [
+     "Departamento de compras",
+     "Nombre",
+     "confirmado",
+     10,
+     33
+    ]
+   ],
+   [
+    [
+     "Lucía Martín Ñúñez",
+     "Nombre",
+     "confirmado",
+     21,
+     39
+    ]
+   ],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [
+    [
+     "ROSENDO PEREZ INVENTADO",
+     "Nombre",
+     "confirmado",
+     10,
+     33
+    ]
+   ],
+   [
+    [
+     "12345678Z",
+     "DNI + Identificador",
+     "confirmado",
+     5,
+     14
+    ],
+    [
+     "612345678",
+     "Teléfono",
+     "confirmado",
+     30,
+     39
+    ]
+   ],
+   [],
+   [
+    [
+     "José María Fernández de la Vega",
+     "Nombre",
+     "confirmado",
+     20,
+     51
+    ]
+   ],
+   [
+    [
+     "Ruiz Martín, Ana",
+     "Nombre",
+     "confirmado",
+     20,
+     36
+    ]
+   ],
+   [
+    [
+     "Avenida de la Constitución 5",
+     "Dirección",
+     "confirmado",
+     7,
+     35
+    ]
+   ],
+   [
+    [
+     "02640",
+     "Dirección",
+     "confirmado",
+     4,
+     9
+    ]
+   ],
+   [
+    [
+     "Villainventada",
+     "Dirección",
+     "confirmado",
+     11,
+     25
+    ]
+   ],
+   [
+    [
+     "ana@ejemplo.es",
+     "Email",
+     "confirmado",
+     20,
+     34
+    ]
+   ],
+   [
+    [
+     "x@y.es",
+     "Email",
+     "confirmado",
+     8,
+     14
+    ]
+   ],
+   [
+    [
+     "2023/ABC-1234",
+     "Identificador",
+     "confirmado",
+     11,
+     24
+    ]
+   ],
+   [
+    [
+     "CLM0012345678",
+     "Identificador",
+     "confirmado",
+     18,
+     31
+    ]
+   ],
+   [
+    [
+     "Gerente",
+     "Nombre",
+     "confirmado",
+     9,
+     16
+    ]
+   ],
+   [
+    [
+     "Pablo Gil",
+     "Nombre",
+     "confirmado",
+     15,
+     24
+    ]
+   ],
+   [
+    [
+     "Marta",
+     "Nombre",
+     "confirmado",
+     11,
+     16
+    ]
+   ],
+   [
+    [
+     "Construcciones y Reformas Levante S.L.U.",
+     "Empresa",
+     "confirmado",
+     14,
+     54
+    ]
+   ],
+   [
+    [
+     "Acme",
+     "Empresa",
+     "confirmado",
+     22,
+     26
+    ]
+   ],
+   [],
+   [],
+   [],
+   [],
+   [
+    [
+     "612345678",
+     "Teléfono",
+     "confirmado",
+     9,
+     18
+    ]
+   ],
+   [
+    [
+     ": 612345678",
+     "Teléfono",
+     "confirmado",
+     4,
+     15
+    ],
+    [
+     "699 11 22 33",
+     "Teléfono",
+     "confirmado",
+     24,
+     36
+    ]
+   ],
+   [],
+   [],
+   [],
+   [
+    [
+     "Construcciones Martínez y Hnos. S.L.",
+     "Empresa",
+     "confirmado",
+     0,
+     36
+    ]
+   ],
+   [
+    [
+     "TRANSPORTES DEL ESTE SA",
+     "Empresa",
+     "confirmado",
+     0,
+     23
+    ]
+   ],
+   [],
+   [],
+   []
+  ],
+  "medicos_y_centros": [
+   [],
+   [],
+   [
+    [
+     "MARTA SÁNCHEZ ITURBE",
+     "Nombre",
+     "confirmado",
+     10,
+     30
+    ],
+    [
+     "2024-118374",
+     "Identificador",
+     "confirmado",
+     53,
+     64
+    ]
+   ],
+   [
+    [
+     "12345678Z",
+     "DNI + Identificador",
+     "confirmado",
+     5,
+     14
+    ],
+    [
+     "04/07/1978",
+     "Fecha de nacimiento",
+     "confirmado",
+     61,
+     71
+    ]
+   ],
+   [
+    [
+     "4471902",
+     "Identificador + Centro",
+     "confirmado",
+     21,
+     28
+    ]
+   ],
+   [
+    [
+     "C/ Mayor 3, 3ºB, 28013 Madrid",
+     "Dirección",
+     "confirmado",
+     11,
+     40
+    ]
+   ],
+   [
+    [
+     "612 34 56 78",
+     "Teléfono",
+     "confirmado",
+     10,
+     22
+    ],
+    [
+     "marta.sanchez@correo.es",
+     "Email",
+     "confirmado",
+     47,
+     70
+    ]
+   ],
+   [
+    [
+     "28 12345678 42",
+     "Seguridad Social",
+     "probable",
+     20,
+     34
+    ],
+    [
+     "Dr. Juan Pérez Gil",
+     "Personal sanitario",
+     "confirmado",
+     48,
+     66
+    ]
+   ],
+   [
+    [
+     "Ana Lomas Ruiz - Nº Colegiado 281145872",
+     "Personal sanitario + Colegiado + Identificador",
+     "confirmado",
+     26,
+     65
+    ]
+   ],
+   [],
+   [],
+   [
+    [
+     "4471902",
+     "Identificador",
+     "confirmado",
+     4,
+     11
+    ]
+   ],
+   [
+    [
+     "4471902",
+     "Identificador",
+     "confirmado",
+     12,
+     19
+    ]
+   ],
+   [
+    [
+     "clínica del",
+     "Centro",
+     "confirmado",
+     9,
+     20
+    ]
+   ],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [
+    [
+     "X1234567L",
+     "NIE + Identificador",
+     "confirmado",
+     4,
+     13
+    ],
+    [
+     "Y-1234567-X",
+     "NIE",
+     "confirmado",
+     21,
+     32
+    ]
+   ],
+   [
+    [
+     "281234567842",
+     "Seguridad Social",
+     "probable",
+     17,
+     29
+    ],
+    [
+     "28/12345678/42",
+     "Seguridad Social",
+     "probable",
+     32,
+     46
+    ]
+   ],
+   [
+    [
+     "ES91 2100 0418 4502 0005 1332",
+     "IBAN",
+     "confirmado",
+     5,
+     34
+    ]
+   ],
+   [
+    [
+     "ES9121000418450200051332",
+     "IBAN",
+     "confirmado",
+     0,
+     24
+    ]
+   ],
+   [
+    [
+     "AAB123456",
+     "Pasaporte + Identificador",
+     "confirmado",
+     10,
+     19
+    ]
+   ],
+   [
+    [
+     "0034 912345678",
+     "Teléfono",
+     "confirmado",
+     31,
+     45
+    ],
+    [
+     "955 12 34 56",
+     "Teléfono",
+     "confirmado",
+     48,
+     60
+    ]
+   ],
+   [
+    [
+     "955 123 456",
+     "Teléfono",
+     "confirmado",
+     5,
+     16
+    ]
+   ],
+   [
+    [
+     "612345678",
+     "Teléfono",
+     "confirmado",
+     7,
+     16
+    ]
+   ],
+   [
+    [
+     "Oferta de Transportes Pérez, S.L.",
+     "Empresa",
+     "confirmado",
+     0,
+     33
+    ],
+    [
+     "B12345674",
+     "CIF + Identificador",
+     "confirmado",
+     42,
+     51
+    ]
+   ],
+   [
+    [
+     "SUMINISTROS ELÉCTRICOS GARCÍA SL",
+     "Empresa",
+     "confirmado",
+     0,
+     32
+    ]
+   ],
+   [
+    [
+     "Ferretería La Esquina",
+     "Empresa",
+     "confirmado",
+     11,
+     32
+    ]
+   ],
+   [
+    [
+     "4471",
+     "Empresa",
+     "confirmado",
+     9,
+     13
+    ]
+   ],
+   [],
+   [],
+   [
+    [
+     "Ana Torres",
+     "Nombre",
+     "confirmado",
+     5,
+     15
+    ],
+    [
+     "612 34 56 78",
+     "Teléfono",
+     "confirmado",
+     28,
+     40
+    ]
+   ],
+   [
+    [
+     "Grupo Ejemplo Ibérica S.A.U.",
+     "Empresa",
+     "confirmado",
+     0,
+     28
+    ],
+    [
+     "Hermanos López C.B.",
+     "Empresa",
+     "confirmado",
+     31,
+     50
+    ]
+   ],
+   [
+    [
+     "Cooperativa del Campo S.Coop.",
+     "Empresa",
+     "confirmado",
+     0,
+     29
+    ]
+   ],
+   [
+    [
+     "02 1234567 89",
+     "Identificador",
+     "confirmado",
+     26,
+     39
+    ]
+   ],
+   [
+    [
+     "B12345678",
+     "Identificador",
+     "confirmado",
+     5,
+     14
+    ]
+   ],
+   [
+    [
+     ": B-1234567-4",
+     "Identificador + CIF",
+     "confirmado",
+     6,
+     19
+    ]
+   ],
+   [
+    [
+     "B12345674",
+     "CIF",
+     "confirmado",
+     11,
+     20
+    ]
+   ],
+   [],
+   [],
+   [],
+   [
+    [
+     "Luis Gil Mora",
+     "Nombre",
+     "confirmado",
+     12,
+     25
+    ],
+    [
+     "Pedro Ruiz",
+     "Nombre",
+     "confirmado",
+     38,
+     48
+    ]
+   ],
+   [
+    [
+     "Talleres Unidos del Sur",
+     "Empresa",
+     "confirmado",
+     14,
+     37
+    ]
+   ],
+   [
+    [
+     "Departamento de compras",
+     "Nombre",
+     "confirmado",
+     10,
+     33
+    ]
+   ],
+   [
+    [
+     "Lucía Martín Ñúñez",
+     "Nombre",
+     "confirmado",
+     21,
+     39
+    ]
+   ],
+   [
+    [
+     "Hospital San Pablo y",
+     "Centro",
+     "confirmado",
+     0,
+     20
+    ]
+   ],
+   [
+    [
+     "Centro de Salud Las Fuentes",
+     "Centro",
+     "confirmado",
+     0,
+     27
+    ]
+   ],
+   [],
+   [
+    [
+     "clínica Gipuzkoa",
+     "Centro",
+     "confirmado",
+     4,
+     20
+    ]
+   ],
+   [
+    [
+     "Fundación Jiménez Díaz",
+     "Centro",
+     "confirmado",
+     0,
+     22
+    ]
+   ],
+   [
+    [
+     "CLINICA VENTOLERA",
+     "Centro",
+     "confirmado",
+     8,
+     25
+    ]
+   ],
+   [
+    [
+     "CLINICA VENTOLERA",
+     "Centro",
+     "confirmado",
+     0,
+     17
+    ]
+   ],
+   [
+    [
+     "ROSENDO PEREZ INVENTADO",
+     "Nombre",
+     "confirmado",
+     10,
+     33
+    ]
+   ],
+   [
+    [
+     "12345678Z",
+     "DNI + Identificador",
+     "confirmado",
+     5,
+     14
+    ],
+    [
+     "612345678",
+     "Teléfono",
+     "confirmado",
+     30,
+     39
+    ]
+   ],
+   [],
+   [
+    [
+     "José María Fernández de la Vega",
+     "Nombre",
+     "confirmado",
+     20,
+     51
+    ]
+   ],
+   [
+    [
+     "Ruiz Martín, Ana",
+     "Nombre",
+     "confirmado",
+     20,
+     36
+    ]
+   ],
+   [
+    [
+     "Avenida de la Constitución 5",
+     "Dirección",
+     "confirmado",
+     7,
+     35
+    ]
+   ],
+   [
+    [
+     "02640",
+     "Dirección",
+     "confirmado",
+     4,
+     9
+    ]
+   ],
+   [
+    [
+     "Villainventada",
+     "Dirección",
+     "confirmado",
+     11,
+     25
+    ]
+   ],
+   [
+    [
+     "ana@ejemplo.es",
+     "Email",
+     "confirmado",
+     20,
+     34
+    ]
+   ],
+   [
+    [
+     "x@y.es",
+     "Email",
+     "confirmado",
+     8,
+     14
+    ]
+   ],
+   [
+    [
+     "2023/ABC-1234",
+     "Identificador",
+     "confirmado",
+     11,
+     24
+    ]
+   ],
+   [
+    [
+     "CLM0012345678",
+     "Identificador",
+     "confirmado",
+     18,
+     31
+    ]
+   ],
+   [
+    [
+     "Gerente",
+     "Nombre",
+     "confirmado",
+     9,
+     16
+    ]
+   ],
+   [
+    [
+     "Pablo Gil",
+     "Nombre",
+     "confirmado",
+     15,
+     24
+    ]
+   ],
+   [
+    [
+     "Marta",
+     "Nombre",
+     "confirmado",
+     11,
+     16
+    ]
+   ],
+   [
+    [
+     "Construcciones y Reformas Levante S.L.U.",
+     "Empresa",
+     "confirmado",
+     14,
+     54
+    ]
+   ],
+   [
+    [
+     "Acme",
+     "Empresa",
+     "confirmado",
+     22,
+     26
+    ]
+   ],
+   [],
+   [],
+   [
+    [
+     "García para valoración",
+     "Personal sanitario",
+     "confirmado",
+     22,
+     44
+    ]
+   ],
+   [
+    [
+     "Le saludamos",
+     "Personal sanitario",
+     "confirmado",
+     8,
+     20
+    ]
+   ],
+   [
+    [
+     "612345678",
+     "Teléfono",
+     "confirmado",
+     9,
+     18
+    ]
+   ],
+   [
+    [
+     ": 612345678",
+     "Teléfono",
+     "confirmado",
+     4,
+     15
+    ],
+    [
+     "699 11 22 33",
+     "Teléfono",
+     "confirmado",
+     24,
+     36
+    ]
+   ],
+   [],
+   [],
+   [],
+   [
+    [
+     "Construcciones Martínez y Hnos. S.L.",
+     "Empresa",
+     "confirmado",
+     0,
+     36
+    ]
+   ],
+   [
+    [
+     "TRANSPORTES DEL ESTE SA",
+     "Empresa",
+     "confirmado",
+     0,
+     23
+    ]
+   ],
+   [],
+   [],
+   []
+  ],
+  "con_palabras": [
+   [],
+   [],
+   [
+    [
+     "MARTA SÁNCHEZ ITURBE",
+     "Nombre + Dato tuyo",
+     "confirmado",
+     10,
+     30
+    ],
+    [
+     "2024-118374",
+     "Identificador",
+     "confirmado",
+     53,
+     64
+    ]
+   ],
+   [
+    [
+     "12345678Z",
+     "DNI + Identificador",
+     "confirmado",
+     5,
+     14
+    ],
+    [
+     "04/07/1978",
+     "Fecha de nacimiento",
+     "confirmado",
+     61,
+     71
+    ]
+   ],
+   [
+    [
+     "4471902",
+     "Identificador",
+     "confirmado",
+     21,
+     28
+    ]
+   ],
+   [
+    [
+     "C/ Mayor 3, 3ºB, 28013 Madrid",
+     "Dirección",
+     "confirmado",
+     11,
+     40
+    ]
+   ],
+   [
+    [
+     "612 34 56 78",
+     "Teléfono",
+     "confirmado",
+     10,
+     22
+    ],
+    [
+     "marta.sanchez@correo.es",
+     "Email + Dato tuyo",
+     "confirmado",
+     47,
+     70
+    ]
+   ],
+   [
+    [
+     "28 12345678 42",
+     "Seguridad Social",
+     "probable",
+     20,
+     34
+    ],
+    [
+     "Dr. Juan Pérez Gil",
+     "Personal sanitario",
+     "confirmado",
+     48,
+     66
+    ]
+   ],
+   [
+    [
+     "Ana Lomas Ruiz - Nº Colegiado 281145872",
+     "Personal sanitario + Colegiado + Identificador",
+     "confirmado",
+     26,
+     65
+    ]
+   ],
+   [],
+   [],
+   [
+    [
+     "4471902",
+     "Identificador",
+     "confirmado",
+     4,
+     11
+    ]
+   ],
+   [
+    [
+     "4471902",
+     "Identificador",
+     "confirmado",
+     12,
+     19
+    ]
+   ],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [
+    [
+     "X1234567L",
+     "NIE + Identificador",
+     "confirmado",
+     4,
+     13
+    ],
+    [
+     "Y-1234567-X",
+     "NIE",
+     "confirmado",
+     21,
+     32
+    ]
+   ],
+   [
+    [
+     "281234567842",
+     "Seguridad Social",
+     "probable",
+     17,
+     29
+    ],
+    [
+     "28/12345678/42",
+     "Seguridad Social",
+     "probable",
+     32,
+     46
+    ]
+   ],
+   [
+    [
+     "ES91 2100 0418 4502 0005 1332",
+     "IBAN",
+     "confirmado",
+     5,
+     34
+    ]
+   ],
+   [
+    [
+     "ES9121000418450200051332",
+     "IBAN",
+     "confirmado",
+     0,
+     24
+    ]
+   ],
+   [
+    [
+     "AAB123456",
+     "Pasaporte + Identificador",
+     "confirmado",
+     10,
+     19
+    ]
+   ],
+   [
+    [
+     "0034 912345678",
+     "Teléfono",
+     "confirmado",
+     31,
+     45
+    ],
+    [
+     "955 12 34 56",
+     "Teléfono",
+     "confirmado",
+     48,
+     60
+    ]
+   ],
+   [
+    [
+     "955 123 456",
+     "Teléfono",
+     "confirmado",
+     5,
+     16
+    ]
+   ],
+   [
+    [
+     "612345678",
+     "Teléfono",
+     "confirmado",
+     7,
+     16
+    ]
+   ],
+   [
+    [
+     "Oferta de Transportes Pérez, S.L.",
+     "Empresa + Dato tuyo",
+     "confirmado",
+     0,
+     33
+    ],
+    [
+     "B12345674",
+     "CIF + Identificador",
+     "confirmado",
+     42,
+     51
+    ]
+   ],
+   [
+    [
+     "SUMINISTROS ELÉCTRICOS GARCÍA SL",
+     "Empresa",
+     "confirmado",
+     0,
+     32
+    ]
+   ],
+   [
+    [
+     "Ferretería La Esquina",
+     "Empresa",
+     "confirmado",
+     11,
+     32
+    ]
+   ],
+   [
+    [
+     "4471",
+     "Empresa",
+     "confirmado",
+     9,
+     13
+    ]
+   ],
+   [],
+   [],
+   [
+    [
+     "612 34 56 78",
+     "Teléfono",
+     "confirmado",
+     28,
+     40
+    ]
+   ],
+   [
+    [
+     "Grupo Ejemplo Ibérica S.A.U.",
+     "Empresa",
+     "confirmado",
+     0,
+     28
+    ],
+    [
+     "Hermanos López C.B.",
+     "Empresa",
+     "confirmado",
+     31,
+     50
+    ]
+   ],
+   [
+    [
+     "Cooperativa del Campo S.Coop.",
+     "Empresa",
+     "confirmado",
+     0,
+     29
+    ]
+   ],
+   [
+    [
+     "02 1234567 89",
+     "Identificador",
+     "confirmado",
+     26,
+     39
+    ]
+   ],
+   [
+    [
+     "B12345678",
+     "Identificador",
+     "confirmado",
+     5,
+     14
+    ]
+   ],
+   [
+    [
+     ": B-1234567-4",
+     "Identificador + CIF",
+     "confirmado",
+     6,
+     19
+    ]
+   ],
+   [
+    [
+     "B12345674",
+     "CIF",
+     "confirmado",
+     11,
+     20
+    ]
+   ],
+   [],
+   [],
+   [],
+   [
+    [
+     "Luis Gil Mora",
+     "Nombre",
+     "confirmado",
+     12,
+     25
+    ],
+    [
+     "Pedro Ruiz",
+     "Nombre",
+     "confirmado",
+     38,
+     48
+    ]
+   ],
+   [
+    [
+     "Talleres Unidos del Sur",
+     "Empresa",
+     "confirmado",
+     14,
+     37
+    ]
+   ],
+   [
+    [
+     "Departamento de compras",
+     "Nombre",
+     "confirmado",
+     10,
+     33
+    ]
+   ],
+   [
+    [
+     "Lucía Martín Ñúñez",
+     "Nombre",
+     "confirmado",
+     21,
+     39
+    ]
+   ],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [
+    [
+     "ROSENDO PEREZ INVENTADO",
+     "Nombre",
+     "confirmado",
+     10,
+     33
+    ]
+   ],
+   [
+    [
+     "12345678Z",
+     "DNI + Identificador",
+     "confirmado",
+     5,
+     14
+    ],
+    [
+     "612345678",
+     "Teléfono",
+     "confirmado",
+     30,
+     39
+    ]
+   ],
+   [],
+   [
+    [
+     "José María Fernández de la Vega",
+     "Nombre",
+     "confirmado",
+     20,
+     51
+    ]
+   ],
+   [
+    [
+     "Ruiz Martín, Ana",
+     "Nombre",
+     "confirmado",
+     20,
+     36
+    ]
+   ],
+   [
+    [
+     "Avenida de la Constitución 5",
+     "Dirección",
+     "confirmado",
+     7,
+     35
+    ]
+   ],
+   [
+    [
+     "02640",
+     "Dirección",
+     "confirmado",
+     4,
+     9
+    ]
+   ],
+   [
+    [
+     "Villainventada",
+     "Dirección",
+     "confirmado",
+     11,
+     25
+    ]
+   ],
+   [
+    [
+     "ana@ejemplo.es",
+     "Email",
+     "confirmado",
+     20,
+     34
+    ]
+   ],
+   [
+    [
+     "x@y.es",
+     "Email",
+     "confirmado",
+     8,
+     14
+    ]
+   ],
+   [
+    [
+     "2023/ABC-1234",
+     "Identificador",
+     "confirmado",
+     11,
+     24
+    ]
+   ],
+   [
+    [
+     "CLM0012345678",
+     "Identificador",
+     "confirmado",
+     18,
+     31
+    ]
+   ],
+   [
+    [
+     "Gerente",
+     "Nombre",
+     "confirmado",
+     9,
+     16
+    ]
+   ],
+   [
+    [
+     "Pablo Gil",
+     "Nombre",
+     "confirmado",
+     15,
+     24
+    ]
+   ],
+   [
+    [
+     "Marta",
+     "Nombre + Dato tuyo",
+     "confirmado",
+     11,
+     16
+    ]
+   ],
+   [
+    [
+     "Construcciones y Reformas Levante S.L.U.",
+     "Empresa",
+     "confirmado",
+     14,
+     54
+    ]
+   ],
+   [
+    [
+     "Acme",
+     "Empresa",
+     "confirmado",
+     22,
+     26
+    ]
+   ],
+   [],
+   [],
+   [
+    [
+     "García para valoración",
+     "Personal sanitario",
+     "confirmado",
+     22,
+     44
+    ]
+   ],
+   [
+    [
+     "Le saludamos",
+     "Personal sanitario",
+     "confirmado",
+     8,
+     20
+    ]
+   ],
+   [
+    [
+     "612345678",
+     "Teléfono",
+     "confirmado",
+     9,
+     18
+    ]
+   ],
+   [
+    [
+     ": 612345678",
+     "Teléfono",
+     "confirmado",
+     4,
+     15
+    ],
+    [
+     "699 11 22 33",
+     "Teléfono",
+     "confirmado",
+     24,
+     36
+    ]
+   ],
+   [
+    [
+     "Marta",
+     "Dato tuyo",
+     "confirmado",
+     20,
+     25
+    ],
+    [
+     "Sánchez",
+     "Dato tuyo",
+     "confirmado",
+     26,
+     33
+    ],
+    [
+     "marta",
+     "Dato tuyo",
+     "confirmado",
+     40,
+     45
+    ],
+    [
+     "sanchez",
+     "Dato tuyo",
+     "confirmado",
+     46,
+     53
+    ]
+   ],
+   [
+    [
+     "Transportes Pérez",
+     "Dato tuyo",
+     "confirmado",
+     11,
+     28
+    ]
+   ],
+   [],
+   [
+    [
+     "Construcciones Martínez y Hnos. S.L.",
+     "Empresa",
+     "confirmado",
+     0,
+     36
+    ]
+   ],
+   [
+    [
+     "TRANSPORTES DEL ESTE SA",
+     "Empresa",
+     "confirmado",
+     0,
+     23
+    ]
+   ],
+   [],
+   [],
+   []
+  ],
+  "sin_telefono_ni_empresa": [
+   [],
+   [],
+   [
+    [
+     "2024-118374",
+     "Identificador",
+     "confirmado",
+     53,
+     64
+    ]
+   ],
+   [
+    [
+     "12345678Z",
+     "DNI + Identificador",
+     "confirmado",
+     5,
+     14
+    ],
+    [
+     "04/07/1978",
+     "Fecha de nacimiento",
+     "confirmado",
+     61,
+     71
+    ]
+   ],
+   [
+    [
+     "4471902",
+     "Identificador",
+     "confirmado",
+     21,
+     28
+    ]
+   ],
+   [
+    [
+     "C/ Mayor 3, 3ºB, 28013 Madrid",
+     "Dirección",
+     "confirmado",
+     11,
+     40
+    ]
+   ],
+   [
+    [
+     "marta.sanchez@correo.es",
+     "Email",
+     "confirmado",
+     47,
+     70
+    ]
+   ],
+   [
+    [
+     "28 12345678 42",
+     "Seguridad Social",
+     "probable",
+     20,
+     34
+    ]
+   ],
+   [
+    [
+     "Colegiado 281145872",
+     "Colegiado + Identificador",
+     "confirmado",
+     46,
+     65
+    ]
+   ],
+   [],
+   [],
+   [
+    [
+     "4471902",
+     "Identificador",
+     "confirmado",
+     4,
+     11
+    ]
+   ],
+   [
+    [
+     "4471902",
+     "Identificador",
+     "confirmado",
+     12,
+     19
+    ]
+   ],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [
+    [
+     "X1234567L",
+     "NIE + Identificador",
+     "confirmado",
+     4,
+     13
+    ],
+    [
+     "Y-1234567-X",
+     "NIE",
+     "confirmado",
+     21,
+     32
+    ]
+   ],
+   [
+    [
+     "281234567842",
+     "Seguridad Social",
+     "probable",
+     17,
+     29
+    ],
+    [
+     "28/12345678/42",
+     "Seguridad Social",
+     "probable",
+     32,
+     46
+    ]
+   ],
+   [
+    [
+     "ES91 2100 0418 4502 0005 1332",
+     "IBAN",
+     "confirmado",
+     5,
+     34
+    ]
+   ],
+   [
+    [
+     "ES9121000418450200051332",
+     "IBAN",
+     "confirmado",
+     0,
+     24
+    ]
+   ],
+   [
+    [
+     "AAB123456",
+     "Pasaporte + Identificador",
+     "confirmado",
+     10,
+     19
+    ]
+   ],
+   [],
+   [],
+   [],
+   [
+    [
+     "B12345674",
+     "CIF + Identificador",
+     "confirmado",
+     42,
+     51
+    ]
+   ],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [
+    [
+     "02 1234567 89",
+     "Identificador",
+     "confirmado",
+     26,
+     39
+    ]
+   ],
+   [
+    [
+     "B12345678",
+     "Identificador",
+     "confirmado",
+     5,
+     14
+    ]
+   ],
+   [
+    [
+     ": B-1234567-4",
+     "Identificador + CIF",
+     "confirmado",
+     6,
+     19
+    ]
+   ],
+   [
+    [
+     "B12345674",
+     "CIF",
+     "confirmado",
+     11,
+     20
+    ]
+   ],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [
+    [
+     "12345678Z",
+     "DNI + Identificador",
+     "confirmado",
+     5,
+     14
+    ]
+   ],
+   [],
+   [],
+   [],
+   [
+    [
+     "Avenida de la Constitución 5",
+     "Dirección",
+     "confirmado",
+     7,
+     35
+    ]
+   ],
+   [
+    [
+     "02640",
+     "Dirección",
+     "confirmado",
+     4,
+     9
+    ]
+   ],
+   [
+    [
+     "Villainventada",
+     "Dirección",
+     "confirmado",
+     11,
+     25
+    ]
+   ],
+   [
+    [
+     "ana@ejemplo.es",
+     "Email",
+     "confirmado",
+     20,
+     34
+    ]
+   ],
+   [
+    [
+     "x@y.es",
+     "Email",
+     "confirmado",
+     8,
+     14
+    ]
+   ],
+   [
+    [
+     "2023/ABC-1234",
+     "Identificador",
+     "confirmado",
+     11,
+     24
+    ]
+   ],
+   [
+    [
+     "CLM0012345678",
+     "Identificador",
+     "confirmado",
+     18,
+     31
+    ]
+   ],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   [],
+   []
+  ]
+ },
+ "empresas": [
+  "Oferta de Transportes Pérez",
+  "Transportes Pérez",
+  "SUMINISTROS ELÉCTRICOS GARCÍA",
+  "ELÉCTRICOS GARCÍA",
+  "Grupo Ejemplo Ibérica",
+  "Ejemplo Ibérica",
+  "Hermanos López",
+  "Cooperativa del Campo",
+  "Construcciones y Reformas Levante",
+  "Reformas Levante",
+  "Construcciones Martínez y Hnos",
+  "Martínez y Hnos",
+  "TRANSPORTES DEL ESTE"
+ ],
+ "comprobar": {
+  "nada": [
+   "sigue leyéndose algo que se había quitado",
+   "vuelve a reconocerse: DNI",
+   "vuelve a reconocerse: DNI",
+   "vuelve a reconocerse: Teléfono",
+   "vuelve a reconocerse: Teléfono",
+   "vuelve a reconocerse: Teléfono",
+   "vuelve a reconocerse: Teléfono",
+   "vuelve a reconocerse: Teléfono",
+   "vuelve a reconocerse: Teléfono",
+   "vuelve a reconocerse: Teléfono",
+   "vuelve a reconocerse: Teléfono",
+   "vuelve a reconocerse: Teléfono",
+   "al releer, el detector encuentra: Nombre",
+   "al releer, el detector encuentra: Identificador",
+   "al releer, el detector encuentra: DNI + Identificador",
+   "al releer, el detector encuentra: Fecha de nacimiento",
+   "al releer, el detector encuentra: Identificador",
+   "al releer, el detector encuentra: Dirección",
+   "al releer, el detector encuentra: Colegiado + Identificador",
+   "al releer, el detector encuentra: Identificador",
+   "al releer, el detector encuentra: Identificador",
+   "al releer, el detector encuentra: NIE + Identificador",
+   "al releer, el detector encuentra: Pasaporte + Identificador",
+   "al releer, el detector encuentra: Teléfono",
+   "al releer, el detector encuentra: Empresa",
+   "al releer, el detector encuentra: CIF + Identificador",
+   "al releer, el detector encuentra: Empresa",
+   "al releer, el detector encuentra: Empresa",
+   "al releer, el detector encuentra: Empresa",
+   "al releer, el detector encuentra: Nombre",
+   "al releer, el detector encuentra: Empresa",
+   "al releer, el detector encuentra: Empresa",
+   "al releer, el detector encuentra: Empresa",
+   "al releer, el detector encuentra: Identificador",
+   "al releer, el detector encuentra: Identificador",
+   "al releer, el detector encuentra: Identificador + CIF",
+   "al releer, el detector encuentra: Nombre",
+   "al releer, el detector encuentra: Nombre",
+   "al releer, el detector encuentra: Empresa",
+   "al releer, el detector encuentra: Nombre",
+   "al releer, el detector encuentra: Nombre",
+   "al releer, el detector encuentra: Nombre",
+   "al releer, el detector encuentra: DNI + Identificador",
+   "al releer, el detector encuentra: Nombre",
+   "al releer, el detector encuentra: Nombre",
+   "al releer, el detector encuentra: Dirección",
+   "al releer, el detector encuentra: Dirección",
+   "al releer, el detector encuentra: Dirección",
+   "al releer, el detector encuentra: Identificador",
+   "al releer, el detector encuentra: Identificador",
+   "al releer, el detector encuentra: Nombre",
+   "al releer, el detector encuentra: Nombre",
+   "al releer, el detector encuentra: Nombre",
+   "al releer, el detector encuentra: Empresa",
+   "al releer, el detector encuentra: Empresa",
+   "al releer, el detector encuentra: Empresa",
+   "al releer, el detector encuentra: Empresa"
+  ],
+  "medicos_y_centros": [
+   "sigue leyéndose algo que se había quitado",
+   "vuelve a reconocerse: DNI",
+   "vuelve a reconocerse: DNI",
+   "vuelve a reconocerse: Teléfono",
+   "vuelve a reconocerse: Teléfono",
+   "vuelve a reconocerse: Teléfono",
+   "vuelve a reconocerse: Teléfono",
+   "vuelve a reconocerse: Teléfono",
+   "vuelve a reconocerse: Teléfono",
+   "vuelve a reconocerse: Teléfono",
+   "vuelve a reconocerse: Teléfono",
+   "vuelve a reconocerse: Teléfono",
+   "al releer, el detector encuentra: Nombre",
+   "al releer, el detector encuentra: Identificador",
+   "al releer, el detector encuentra: DNI + Identificador",
+   "al releer, el detector encuentra: Fecha de nacimiento",
+   "al releer, el detector encuentra: Identificador + Centro",
+   "al releer, el detector encuentra: Dirección",
+   "al releer, el detector encuentra: Personal sanitario",
+   "al releer, el detector encuentra: Personal sanitario + Colegiado + Identificador",
+   "al releer, el detector encuentra: Identificador",
+   "al releer, el detector encuentra: Identificador",
+   "al releer, el detector encuentra: Centro",
+   "al releer, el detector encuentra: NIE + Identificador",
+   "al releer, el detector encuentra: Pasaporte + Identificador",
+   "al releer, el detector encuentra: Teléfono",
+   "al releer, el detector encuentra: Empresa",
+   "al releer, el detector encuentra: CIF + Identificador",
+   "al releer, el detector encuentra: Empresa",
+   "al releer, el detector encuentra: Empresa",
+   "al releer, el detector encuentra: Empresa",
+   "al releer, el detector encuentra: Nombre",
+   "al releer, el detector encuentra: Empresa",
+   "al releer, el detector encuentra: Empresa",
+   "al releer, el detector encuentra: Empresa",
+   "al releer, el detector encuentra: Identificador",
+   "al releer, el detector encuentra: Identificador",
+   "al releer, el detector encuentra: Identificador + CIF",
+   "al releer, el detector encuentra: Nombre",
+   "al releer, el detector encuentra: Nombre",
+   "al releer, el detector encuentra: Empresa",
+   "al releer, el detector encuentra: Nombre",
+   "al releer, el detector encuentra: Nombre",
+   "al releer, el detector encuentra: Centro",
+   "al releer, el detector encuentra: Centro",
+   "al releer, el detector encuentra: Centro",
+   "al releer, el detector encuentra: Centro",
+   "al releer, el detector encuentra: Centro",
+   "al releer, el detector encuentra: Centro",
+   "al releer, el detector encuentra: Nombre",
+   "al releer, el detector encuentra: DNI + Identificador",
+   "al releer, el detector encuentra: Nombre",
+   "al releer, el detector encuentra: Nombre",
+   "al releer, el detector encuentra: Dirección",
+   "al releer, el detector encuentra: Dirección",
+   "al releer, el detector encuentra: Dirección",
+   "al releer, el detector encuentra: Identificador",
+   "al releer, el detector encuentra: Identificador",
+   "al releer, el detector encuentra: Nombre",
+   "al releer, el detector encuentra: Nombre",
+   "al releer, el detector encuentra: Nombre",
+   "al releer, el detector encuentra: Empresa",
+   "al releer, el detector encuentra: Empresa",
+   "al releer, el detector encuentra: Personal sanitario",
+   "al releer, el detector encuentra: Personal sanitario",
+   "al releer, el detector encuentra: Empresa",
+   "al releer, el detector encuentra: Empresa"
+  ],
+  "con_palabras": [
+   "sigue leyéndose algo que se había quitado",
+   "vuelve a reconocerse: DNI",
+   "vuelve a reconocerse: DNI",
+   "vuelve a reconocerse: Teléfono",
+   "vuelve a reconocerse: Teléfono",
+   "vuelve a reconocerse: Teléfono",
+   "vuelve a reconocerse: Teléfono",
+   "vuelve a reconocerse: Teléfono",
+   "vuelve a reconocerse: Teléfono",
+   "vuelve a reconocerse: Teléfono",
+   "vuelve a reconocerse: Teléfono",
+   "vuelve a reconocerse: Teléfono",
+   "al releer, el detector encuentra: Nombre + Dato tuyo",
+   "al releer, el detector encuentra: Identificador",
+   "al releer, el detector encuentra: DNI + Identificador",
+   "al releer, el detector encuentra: Fecha de nacimiento",
+   "al releer, el detector encuentra: Identificador",
+   "al releer, el detector encuentra: Dirección",
+   "al releer, el detector encuentra: Email + Dato tuyo",
+   "al releer, el detector encuentra: Personal sanitario",
+   "al releer, el detector encuentra: Personal sanitario + Colegiado + Identificador",
+   "al releer, el detector encuentra: Identificador",
+   "al releer, el detector encuentra: Identificador",
+   "al releer, el detector encuentra: NIE + Identificador",
+   "al releer, el detector encuentra: Pasaporte + Identificador",
+   "al releer, el detector encuentra: Teléfono",
+   "al releer, el detector encuentra: Empresa + Dato tuyo",
+   "al releer, el detector encuentra: CIF + Identificador",
+   "al releer, el detector encuentra: Empresa",
+   "al releer, el detector encuentra: Empresa",
+   "al releer, el detector encuentra: Empresa",
+   "al releer, el detector encuentra: Empresa",
+   "al releer, el detector encuentra: Empresa",
+   "al releer, el detector encuentra: Empresa",
+   "al releer, el detector encuentra: Identificador",
+   "al releer, el detector encuentra: Identificador",
+   "al releer, el detector encuentra: Identificador + CIF",
+   "al releer, el detector encuentra: Nombre",
+   "al releer, el detector encuentra: Nombre",
+   "al releer, el detector encuentra: Empresa",
+   "al releer, el detector encuentra: Nombre",
+   "al releer, el detector encuentra: Nombre",
+   "al releer, el detector encuentra: Nombre",
+   "al releer, el detector encuentra: DNI + Identificador",
+   "al releer, el detector encuentra: Nombre",
+   "al releer, el detector encuentra: Nombre",
+   "al releer, el detector encuentra: Dirección",
+   "al releer, el detector encuentra: Dirección",
+   "al releer, el detector encuentra: Dirección",
+   "al releer, el detector encuentra: Identificador",
+   "al releer, el detector encuentra: Identificador",
+   "al releer, el detector encuentra: Nombre",
+   "al releer, el detector encuentra: Nombre",
+   "al releer, el detector encuentra: Nombre + Dato tuyo",
+   "al releer, el detector encuentra: Empresa",
+   "al releer, el detector encuentra: Empresa",
+   "al releer, el detector encuentra: Personal sanitario",
+   "al releer, el detector encuentra: Personal sanitario",
+   "al releer, el detector encuentra: Dato tuyo",
+   "al releer, el detector encuentra: Dato tuyo",
+   "al releer, el detector encuentra: Dato tuyo",
+   "al releer, el detector encuentra: Dato tuyo",
+   "al releer, el detector encuentra: Dato tuyo",
+   "al releer, el detector encuentra: Empresa",
+   "al releer, el detector encuentra: Empresa"
+  ],
+  "sin_telefono_ni_empresa": [
+   "sigue leyéndose algo que se había quitado",
+   "vuelve a reconocerse: DNI",
+   "vuelve a reconocerse: DNI",
+   "al releer, el detector encuentra: Identificador",
+   "al releer, el detector encuentra: DNI + Identificador",
+   "al releer, el detector encuentra: Fecha de nacimiento",
+   "al releer, el detector encuentra: Identificador",
+   "al releer, el detector encuentra: Dirección",
+   "al releer, el detector encuentra: Colegiado + Identificador",
+   "al releer, el detector encuentra: Identificador",
+   "al releer, el detector encuentra: Identificador",
+   "al releer, el detector encuentra: NIE + Identificador",
+   "al releer, el detector encuentra: Pasaporte + Identificador",
+   "al releer, el detector encuentra: CIF + Identificador",
+   "al releer, el detector encuentra: Identificador",
+   "al releer, el detector encuentra: Identificador",
+   "al releer, el detector encuentra: Identificador + CIF",
+   "al releer, el detector encuentra: DNI + Identificador",
+   "al releer, el detector encuentra: Dirección",
+   "al releer, el detector encuentra: Dirección",
+   "al releer, el detector encuentra: Dirección",
+   "al releer, el detector encuentra: Identificador",
+   "al releer, el detector encuentra: Identificador"
+  ]
+ },
+ "ajustes": {
+  "nada": [
+   [],
+   [],
+   []
+  ],
+  "medicos_y_centros": [
+   [],
+   [],
+   [
+    "Personal sanitario",
+    "Centro"
+   ]
+  ],
+  "con_palabras": [
+   [
+    "Marta",
+    "Sánchez",
+    "Iturbe",
+    "Ana Torres",
+    "Transportes Pérez"
+   ],
+   [
+    "Palé",
+    "ana torres"
+   ],
+   [
+    "Personal sanitario"
+   ]
+  ],
+  "sin_telefono_ni_empresa": [
+   [],
+   [],
+   [
+    "sin:Teléfono",
+    "sin:Empresa",
+    "sin:Nombre"
+   ]
+  ]
+ }
+}

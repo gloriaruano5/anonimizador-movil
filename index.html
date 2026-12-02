@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- Esta página no puede conectarse a ningún sitio que no sea ella misma:
+     ni para mandar un documento, ni para pedir nada. Lo hace cumplir el
+     propio navegador. -->
+<meta http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self' blob:; connect-src 'self' blob: data:; img-src 'self' blob: data:; style-src 'self' 'unsafe-inline'; font-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#16181d">
+<meta name="description" content="Quita los datos personales de fotos y PDF sin que salgan del teléfono.">
+<title>Anonimizador</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="iconos/icono-192.png">
+<link rel="apple-touch-icon" href="iconos/icono-192.png">
+<link rel="stylesheet" href="estilos.css">
+<script src="vendor/tesseract/tesseract.min.js" defer></script>
+<script type="module" src="js/app.js"></script>
+</head>
+<body>
+<header class="cabecera">
+  <div class="marca">
+    <img src="iconos/icono-192.png" alt="" width="34" height="34">
+    <div>
+      <h1>Anonimizador</h1>
+      <p class="privado">Todo se queda en este teléfono</p>
+    </div>
+  </div>
+  <button id="instalar" class="boton-instalar" hidden>Instalar</button>
+</header>
+
+<main>
+  <!-- 1. Documentos -->
+  <section id="vista-documentos" class="vista" aria-labelledby="pestana-documentos">
+    <div class="entrada">
+      <label class="boton-grande boton-foto">
+        <input id="camara" type="file" accept="image/*" capture="environment" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h3l1.6-2.4h6.8L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.6"/></svg>
+        Hacer una foto
+      </label>
+      <label class="boton-grande boton-elegir">
+        <input id="elegir" type="file" accept="image/*,application/pdf,.pdf" multiple hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4"/></svg>
+        Elegir fotos o PDF
+      </label>
+    </div>
+
+    <div id="sin-documentos" class="vacio">
+      <div class="hoja" aria-hidden="true"><i></i><i class="corta"></i><i></i><b></b><i class="corta"></i></div>
+      <p>Haz una foto a un documento o elige fotos y PDF del teléfono. Se tachan aquí mismo: no se suben a ningún sitio.</p>
+    </div>
+
+    <ul id="lista-documentos" class="lista" aria-live="polite"></ul>
+
+    <div class="pie-accion">
+      <button id="limpiar" class="accion" disabled>Limpiar</button>
+    </div>
+  </section>
+
+  <!-- 2. Qué tachar -->
+  <section id="vista-ajustes" class="vista" hidden aria-labelledby="pestana-ajustes">
+    <h2>Qué datos se tachan</h2>
+    <p class="nota">Lo que desmarques se quedará visible en la copia.</p>
+    <div id="casillas" class="casillas"></div>
+
+    <h2><label for="palabras">Palabras que se tachan siempre</label></h2>
+    <p class="nota">Una por línea: nombres, apellidos, empresas, calles… Da igual tildes y mayúsculas.</p>
+    <textarea id="palabras" rows="6" autocapitalize="words" spellcheck="false" placeholder="Transportes Ejemplo&#10;Ana Torres"></textarea>
+
+    <h2><label for="nunca">Palabras que no se tachan nunca</label></h2>
+    <p class="nota">Por si se tacha algo que tiene que quedarse.</p>
+    <textarea id="nunca" rows="3" spellcheck="false"></textarea>
+
+    <p class="guardado" id="guardado" role="status"></p>
+    <p class="nota pequena">Estas listas se guardan solo en este teléfono.</p>
+  </section>
+
+  <!-- 3. Limpios -->
+  <section id="vista-limpios" class="vista" hidden aria-labelledby="pestana-limpios">
+    <p id="resumen" class="resumen" role="status" hidden></p>
+    <div id="sin-limpios" class="vacio">
+      <div class="hoja" aria-hidden="true"><i></i><b></b><i class="corta"></i><b class="corta"></b><i></i></div>
+      <p>Aquí aparecerán las copias limpias, listas para mandar.</p>
+    </div>
+    <ul id="lista-limpios" class="lista"></ul>
+    <p id="recordatorio" class="nota recordatorio" hidden>Antes de mandar una copia, ábrela y mírala.</p>
+  </section>
+</main>
+
+<nav class="pestanas" role="tablist" aria-label="Secciones">
+  <button role="tab" id="pestana-documentos" aria-controls="vista-documentos" aria-selected="true" data-vista="documentos">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4"/></svg>
+    <span>Documentos</span><em id="cuenta-documentos" hidden></em>
+  </button>
+  <button role="tab" id="pestana-ajustes" aria-controls="vista-ajustes" aria-selected="false" data-vista="ajustes">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h14M5 12h9M5 17h11"/><rect x="15" y="10" width="5" height="4" class="relleno"/></svg>
+    <span>Qué tachar</span>
+  </button>
+  <button role="tab" id="pestana-limpios" aria-controls="vista-limpios" aria-selected="false" data-vista="limpios">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6z"/><path d="M9 14l2.2 2.2L15.5 11"/></svg>
+    <span>Limpios</span><em id="cuenta-limpios" hidden></em>
+  </button>
+</nav>
+
+<!-- Mientras limpia -->
+<div id="trabajando" class="capa" hidden role="dialog" aria-modal="true" aria-labelledby="trabajando-titulo">
+  <div class="tarjeta-trabajo">
+    <div class="tachando" aria-hidden="true"><i></i><i></i><i></i></div>
+    <p id="trabajando-titulo" class="trabajo-titulo">Limpiando…</p>
+    <p id="trabajando-paso" class="trabajo-paso"></p>
+    <progress id="trabajando-barra" max="1" value="0"></progress>
+    <p class="nota">No cierres la app hasta que termine.</p>
+  </div>
+</div>
+
+<!-- Ver una copia -->
+<div id="visor" class="capa visor" hidden role="dialog" aria-modal="true" aria-label="Copia limpia">
+  <div class="visor-barra">
+    <button id="visor-cerrar" class="boton-texto">Cerrar</button>
+    <span id="visor-nombre"></span>
+  </div>
+  <div class="visor-cuerpo"><img id="visor-imagen" alt="Vista de la copia limpia"></div>
+  <p id="visor-nota" class="visor-nota"></p>
+</div>
+
+<div id="aviso" class="aviso" role="status" hidden></div>
+</body>
+</html>

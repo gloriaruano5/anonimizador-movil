@@ -1,0 +1,23 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Banco de pruebas del motor</title>
+<script src="../../vendor/tesseract/tesseract.min.js"></script>
+<script>globalThis.__bancoDePruebas = true;</script>
+<script type="module">
+  import { limpiar, cerrarLector } from "../../js/motor.js";
+  import { ajustesDe } from "../../js/deteccion.js";
+  const aBase64 = async (blob) => {
+    const bytes = new Uint8Array(await blob.arrayBuffer()); let s = "";
+    for (let i = 0; i < bytes.length; i += 0x8000) s += String.fromCharCode(...bytes.subarray(i, i + 0x8000));
+    return btoa(s);
+  };
+  window.probar = async (base64, nombre, tipo, terminos = [], nunca = [], casillas = {}) => {
+    const bytes = Uint8Array.from(atob(base64), (c) => c.charCodeAt(0));
+    const archivo = new File([bytes], nombre, { type: tipo });
+    const avisos = [];
+    const r = await limpiar(archivo, { terminos, nunca, ajustes: ajustesDe(casillas) }, (t) => avisos.push(t));
+    return { ...r, copia: r.copia ? await aBase64(r.copia) : null, miniatura: !!r.miniatura, vista: !!r.vista, progreso: avisos };
+  };
+  window.cerrar = cerrarLector;
+  window.listo = true;
+</script>
