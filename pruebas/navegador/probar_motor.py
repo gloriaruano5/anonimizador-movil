@@ -14,7 +14,11 @@ from playwright.sync_api import sync_playwright
 
 RAIZ = Path(__file__).resolve().parents[2]
 DOCS = Path(sys.argv[1])
-TERMINOS = ["Ana Torres"]
+TERMINOS = ["Ana Torres", "Ejemplo Ibérica"]
+# Lo que no puede leerse en ninguna copia (todo inventado). Los números se
+# comparan sin espacios, porque el otro lector a veces los junta.
+PROHIBIDOS = ("12345678Z", "Torres", "ana.torres", "ES91", "2100 0418", "B12345674", "Pérez", "Perez",
+              "Inventada", "info@ejemplo", "123 4567", "ES60", "0049 1500")
 
 def servir():
     manejador = functools.partial(http.server.SimpleHTTPRequestHandler, directory=str(RAIZ))
@@ -45,8 +49,9 @@ def main():
         ctx = nav.new_context(viewport={"width": 390, "height": 844}, device_scale_factor=2, is_mobile=True, has_touch=True)
         pagina = ctx.new_page()
         pagina.on("request", lambda r: fuera.append(r.url) if not r.url.startswith(base) and not r.url.startswith(("blob:", "data:")) else None)
-        pagina.on("console", lambda m: print("   consola:", m.text) if m.type == "error" else None)
-        pagina.goto(f"{base}/pruebas/navegador/motor.html")
+        pagina.on("console", lambda m: print("   consola:", m.text) if m.type == "error" and "Estimating resolution" not in m.text and "favicon" not in m.text and "404" not in m.text else None)
+        import os
+        pagina.goto(f"{base}/pruebas/navegador/motor.html" + (f"?modo={os.environ['MODO']}" if os.environ.get("MODO") else ""))
         pagina.wait_for_function("window.listo === true")
         nombres = sorted(f.name for f in DOCS.iterdir() if f.suffix in (".pdf", ".jpg") and not f.name.startswith("SALIDA"))
         for nombre, tipo in ((n, "application/pdf" if n.endswith(".pdf") else "image/jpeg") for n in nombres):
@@ -54,6 +59,7 @@ def main():
             r = pagina.evaluate("([d, n, t, ter]) => window.probar(d, n, t, ter)", [datos, nombre, tipo, TERMINOS])
             print(f"\n== {nombre}: limpio={r['limpio']} tachados={len(r['tachados'])} {sorted(set(r['tachados']))} confianza={r.get('confianza')}")
             if r["motivo"]: print("   motivo:", r["motivo"], r["avisos"])
+            for lec in r.get("lecturas") or []: print("   LECTURA:", lec.replace("\n", " | "))
             for rel in r.get("relecturas") or []: print("   RELECTURA:", rel.replace("\n", " | "))
             if not r["limpio"]:
                 # Sin copia no hay fuga: «Revisar» es la respuesta buena para
@@ -63,8 +69,8 @@ def main():
             (DOCS / ("SALIDA " + r["nombreCopia"])).write_bytes(copia)
             leido = releer(copia, r["nombreCopia"].endswith(".pdf"))
             print("   releído con otro lector:", leido[:300].replace("\n", " | "))
-            for prohibido in ("12345678Z", "Torres", "612", "ana.torres", "ES91", "B12345674", "Pérez", "Perez", "Inventado"):
-                if prohibido.lower() in leido.lower():
+            for prohibido in PROHIBIDOS:
+                if prohibido.lower().replace(" ", "") in leido.lower().replace(" ", ""):
                     print("   !! SIGUE VIÉNDOSE:", prohibido); fallos += 1
             for queda in ("Palé", "150,00", "181,50", "Total"):
                 if queda.lower() not in leido.lower():

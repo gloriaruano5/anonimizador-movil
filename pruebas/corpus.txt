@@ -83,3 +83,25 @@ TRANSPORTES DEL ESTE SA, S.L. y SL
 Total factura 1.234,56 € IVA 21%
 2024-118374 1978 12345678 1234567
 Zaragoza, 12 de marzo de 2024
+Ejemplo Ibérica S.A. | Pol. Ind. El Olmo | Calle Inventada, 6 - 8 | 08400 Villaejemplo (Barcelona) | +34 93 123 4567 | info@ejemplo.es | www.ejemplo.com
+Registro mercantil de Barcelona
+Tomo 1234 Libro 5678 Sec 2ª Folio 18 Hoja 12345 Incp. 1ª
+C.I.F: ESB12345674
+Facturado a ESB12345674 y NIF ES12345678Z
+Banco Ejemplo, S.A.  SWIFT: BEXAESMM  IBAN: ES60 0049 1500 0512 3456 7892
+Tel. 93 123 4567 · Tlf: 931 23 45 67 · móvil 612 345 678 · 0034 612.345.678 · 93-123-45-67
+Num. Presupuesto 100012345, Nº Cliente 1234567
+Compra 10000 Unidades a 12345 EUR
+Vivo en la calle de atrás desde 2019
+Avda. de los Olmos 44 - 28850 Torrejón de Ardoz (Madrid)
+C/ Real 1, 3ºA y Plaza de la Constitución 5
+Polígono Industrial Las Lomas, 12
+Hoja B-123456, inscripción 1ª
+Más en https://ejemplo.es/contacto o www.ejemplo-grupo.co.uk
+N* Petici6n: 2024-118374
+Domici1io: C/ Mayor 3, 3*B, 28013 Madrid
+Pacient3: ANA
+Fecha de extracci6n: 12/03/2024
+Ref 1619ES5681 Simplex R5100F +100L   1,00 PI   5.685,00 / 1 PI
+Importe total 6.878,96 EUR
+Condiciones de entrega DAP Villaejemplo, Incoterms® 2020

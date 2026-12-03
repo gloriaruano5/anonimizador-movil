@@ -20,9 +20,15 @@ import { pdfDeImagenes } from "./pdfsimple.js";
 const ESCALA_PDF = 2.5;          // 180 ppp: el lector lee bien la letra de una factura
 const LADO_MAXIMO = 2600;        // una foto de 12 Mpx se reduce: más no lee mejor y agota la memoria
 const CALIDAD_JPEG = 0.86;
-const MINIMO_PALABRAS = 3;
-const MAXIMO_PAGINAS = 15;
-const CONFIANZA_MINIMA = 80;     // media de lo que el lector dice estar seguro de cada palabra (0-100)       // cada página ocupa memoria hasta el final: un móvil no da para más       // menos que esto en una foto es que no se ha podido leer
+const MINIMO_PALABRAS = 3;       // menos que esto en una foto es que no se ha podido leer
+const MAXIMO_PAGINAS = 15;       // cada página ocupa memoria hasta el final: un móvil no da para más
+const CONFIANZA_MINIMA = 80;     // media de lo que el lector dice estar seguro de cada palabra (0-100)
+// Cada página se lee de dos maneras y se tacha lo que encuentre cualquiera de
+// las dos (03-12-2026): como documento ordenado (3), que sigue bien los
+// renglones de una foto torcida, y buscando todo el texto disperso (11), que
+// no se salta la letra pequeña de un pie de página. Cada una se dejaba datos
+// que la otra veía.
+const MODOS = ["3", "11"];
 
 // ------------------------------------------------------------ las librerías
 
@@ -182,9 +188,30 @@ function paraLeer(lienzo) {
  *  porque el lector sabe seguir un renglón torcido. Agrupando por altura, una
  *  foto torcida partía «Transportes Pérez Inventado, S.L.» en dos renglones y
  *  ni el detector ni la comprobación la reconocían (02-12-2026). */
-async function leerImagen(lienzo, avisar) {
+/** Se lee la página ampliada: la letra pequeña de un pie de página (dirección,
+ *  CIF, cuentas del proveedor) mide en una foto 12 o 14 puntos de alto, y a
+ *  ese tamaño el lector ni la ve. Lo que no se lee no se tacha ni se comprueba:
+ *  una foto así salía como «Listo» con el pie entero a la vista (03-12-2026).
+ *  Las posiciones se devuelven en el tamaño de la página de verdad. */
+const LADO_LECTURA = 4000;
+const AMPLIAR_COMO_MUCHO = 2.2;
+
+function ampliado(lienzo) {
+  const factor = Math.min(AMPLIAR_COMO_MUCHO, LADO_LECTURA / Math.max(lienzo.width, lienzo.height));
+  if (factor <= 1.05) return { lienzo, factor: 1 };
+  const grande = lienzoDe(lienzo.width * factor, lienzo.height * factor);
+  const ctx = grande.getContext("2d");
+  ctx.imageSmoothingQuality = "high";
+  ctx.drawImage(lienzo, 0, 0, grande.width, grande.height);
+  return { lienzo: grande, factor: grande.width / lienzo.width };
+}
+
+async function leerImagen(lienzo, avisar, modo = MODOS[0]) {
   const motor = await cargarLector(avisar);
-  const { data } = await motor.recognize(paraLeer(lienzo), {}, { blocks: true, text: false });
+  await motor.setParameters({ tessedit_pageseg_mode: modo });
+  const { lienzo: grande, factor } = ampliado(paraLeer(lienzo));
+  const { data } = await motor.recognize(grande, {}, { blocks: true, text: false });
+  grande.width = grande.height = 0;              // devuelve la memoria ya
   const renglones = [];
   for (const bloque of data.blocks || []) {
     for (const parrafo of bloque.paragraphs || []) {
@@ -192,8 +219,8 @@ async function leerImagen(lienzo, avisar) {
         const palabras = [];
         for (const w of linea.words || []) {
           if (w.text && w.text.trim() && w.confidence >= 30) {
-            palabras.push({ texto: w.text.trim(), x0: w.bbox.x0, y0: w.bbox.y0, x1: w.bbox.x1, y1: w.bbox.y1,
-              confianza: w.confidence });
+            palabras.push({ texto: w.text.trim(), x0: w.bbox.x0 / factor, y0: w.bbox.y0 / factor,
+              x1: w.bbox.x1 / factor, y1: w.bbox.y1 / factor, confianza: w.confidence });
           }
         }
         if (palabras.length) renglones.push(palabras);
@@ -202,6 +229,17 @@ async function leerImagen(lienzo, avisar) {
   }
   return renglones;
 }
+
+/** La página leída de las dos maneras: {modo: renglones}. */
+async function leerDeLasDosManeras(lienzo, avisar) {
+  const lecturas = {};
+  for (const modo of MODOS) lecturas[modo] = await leerImagen(lienzo, avisar, modo);
+  return lecturas;
+}
+
+/** Las líneas de las dos lecturas, una lista detrás de otra. Repetidas no
+ *  molestan: lo que se tapa es un conjunto de palabras. */
+const lineasDeLasDos = (lecturas, recuadros = []) => Object.values(lecturas).flatMap((r) => lineasLeidas(r, recuadros));
 
 /** Renglones del lector -> líneas para el detector. Sin lo que sea uno de
  *  nuestros recuadros (ver esRecuadro). */
@@ -395,27 +433,30 @@ export async function limpiar(archivo, { terminos, nunca, ajustes }, avisar = ()
   if (esPdf(archivo)) {
     for await (const p of paginasDePdf(new Uint8Array(await archivo.arrayBuffer()))) {
       avisar(`Leyendo la página ${p.numero} de ${p.total}…`);
-      if (!p.conTexto) p.renglones = await leerImagen(p.lienzo, avisar);   // escaneado
+      if (!p.conTexto) p.lecturas = await leerDeLasDosManeras(p.lienzo, avisar);   // escaneado
       paginas.push(p);
     }
   } else {
     const p = await paginaDeFoto(archivo);
     avisar("Leyendo la foto…");
-    p.renglones = await leerImagen(p.lienzo, avisar);
+    p.lecturas = await leerDeLasDosManeras(p.lienzo, avisar);
     paginas.push(p);
   }
   resultado.paginas = paginas.length;
-  for (const p of paginas) p.lineas = p.renglones ? lineasLeidas(p.renglones) : agruparEnLineas(p.palabras);
+  for (const p of paginas) p.lineas = p.lecturas ? lineasDeLasDos(p.lecturas) : agruparEnLineas(p.palabras);
 
   const leidas = paginas.reduce((n, p) => n + p.lineas.reduce((m, l) => m + l.palabras.length, 0), 0);
-  const conConfianza = paginas.filter((p) => p.renglones).flatMap((p) => p.renglones.flat());
-  if (conConfianza.length) {
-    resultado.confianza = conConfianza.reduce((n, w) => n + w.confianza, 0) / conConfianza.length;
-  }
-  if (leidas < MINIMO_PALABRAS) {
-    resultado.motivo = "No he podido leer el texto (¿foto borrosa, torcida o con poca luz?). "
-      + "No se ha hecho copia: hazla otra vez con buena luz y de frente.";
-    return resultado;
+  // La confianza se mide en cada una de las dos lecturas y vale la peor: si
+  // una de ellas no saca nada o va a tientas, la foto no se da por buena
+  // (03-12-2026: una foto mala daba una lectura vacía, la medida se quedaba sin
+  // valor y la foto pasaba como «Listo»).
+  for (const p of paginas.filter((pag) => pag.lecturas)) {
+    for (const renglones of Object.values(p.lecturas)) {
+      const palabras = renglones.flat();
+      const media = palabras.length >= MINIMO_PALABRAS
+        ? palabras.reduce((n, w) => n + w.confianza, 0) / palabras.length : 0;
+      resultado.confianza = Math.min(resultado.confianza ?? 100, media);
+    }
   }
 
   // Lo que no se puede leer bien no se da por limpio: si el lector va a
@@ -426,11 +467,13 @@ export async function limpiar(archivo, { terminos, nunca, ajustes }, avisar = ()
     return resultado;
   }
 
+  if (globalThis.__bancoDePruebas) resultado.lecturas = paginas.map((p) => p.lineas.map((l) => l.texto).join("\n"));
+
   // 2. Los nombres de empresa se buscan en todo el documento (como en el ordenador).
   const todo = paginas.map((p) => p.lineas.map((l) => l.texto).join("\n")).join("\n");
   const terminosDoc = [...terminos];
   const nuncaMin = nunca.map((n) => n.toLowerCase());
-  const todoLeido = paginas.filter((p) => p.renglones).map((p) => p.lineas.map((l) => conIniciales(l.texto)).join("\n")).join("\n");
+  const todoLeido = paginas.filter((p) => p.lecturas).map((p) => p.lineas.map((l) => conIniciales(l.texto)).join("\n")).join("\n");
   for (const nombre of [...nombresDeEmpresa(todo, ajustes), ...nombresDeEmpresa(todoLeido, ajustes)]) {
     if (!terminosDoc.includes(nombre) && !nuncaMin.includes(nombre.toLowerCase())) terminosDoc.push(nombre);
   }
@@ -442,7 +485,7 @@ export async function limpiar(archivo, { terminos, nunca, ajustes }, avisar = ()
   const VUELTAS = 3;
   const supervivientes = [];
   for (const p of paginas) {
-    const leida = Boolean(p.renglones);
+    const leida = Boolean(p.lecturas);
     let { tapar, quitado, tachados } = decidir(p.lineas, terminosDoc, nunca, ajustes, leida);
     resultado.tachados.push(...tachados);
     if (!tapar.length) continue;
@@ -452,7 +495,7 @@ export async function limpiar(archivo, { terminos, nunca, ajustes }, avisar = ()
     for (let vuelta = 1; vuelta <= VUELTAS; vuelta++) {
       recuadros.push(...taparEn(p.lienzo, tapar));
       avisar(paginas.length > 1 ? `Comprobando la página ${p.numero} de ${paginas.length}…` : "Comprobando que no quede nada…");
-      const lineas = lineasLeidas(await leerImagen(p.lienzo, avisar), recuadros);
+      const lineas = lineasDeLasDos(await leerDeLasDosManeras(p.lienzo, avisar), recuadros);
       const relectura = lineas.map((l) => l.texto).join("\n");
       if (globalThis.__bancoDePruebas) resultado.relecturas = [...(resultado.relecturas || []), relectura];
       quedan = [...comprobar(relectura, quitado, antes, terminosDoc, nunca, ajustes), ...restosDe(quitado, lineas),

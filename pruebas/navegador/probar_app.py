@@ -39,7 +39,8 @@ with sync_playwright() as p:
     pag = ctx.new_page()
     pag.on("request", lambda r: fuera.append(r.url) if not r.url.startswith((base, "blob:", "data:")) else None)
     pag.on("pageerror", lambda e: errores.append(str(e)))
-    pag.on("console", lambda m: errores.append(m.text) if m.type == "error" else None)
+    # «Estimating resolution» es el lector contando lo que hace, no un error.
+    pag.on("console", lambda m: errores.append(m.text) if m.type == "error" and "Estimating resolution" not in m.text else None)
 
     pag.goto(base + "/")
     pag.wait_for_selector("#casillas .casilla", state="attached")

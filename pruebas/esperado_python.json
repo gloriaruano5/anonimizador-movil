@@ -2,7 +2,22 @@
  "analizar": {
   "nada": [
    [],
-   [],
+   [
+    [
+     "Avda. de los Olmos 44",
+     "Dirección",
+     "confirmado",
+     0,
+     21
+    ],
+    [
+     "28850 Torrejón de Ardoz (Madrid)",
+     "Dirección",
+     "confirmado",
+     24,
+     56
+    ]
+   ],
    [
     [
      "MARTA SÁNCHEZ ITURBE",
@@ -111,8 +126,24 @@
    [],
    [],
    [],
-   [],
-   [],
+   [
+    [
+     "C/ Mayor 3, 3*B, 28013 Madrid",
+     "Dirección",
+     "confirmado",
+     11,
+     40
+    ]
+   ],
+   [
+    [
+     "2024-118374",
+     "Identificador",
+     "confirmado",
+     13,
+     24
+    ]
+   ],
    [
     [
      "X1234567L",
@@ -173,6 +204,13 @@
     ]
    ],
    [
+    [
+     "+34 612 345 678",
+     "Teléfono",
+     "confirmado",
+     10,
+     25
+    ],
     [
      "0034 912345678",
      "Teléfono",
@@ -572,6 +610,13 @@
      "confirmado",
      0,
      36
+    ],
+    [
+     "C/ Real 1",
+     "Dirección",
+     "confirmado",
+     39,
+     48
     ]
    ],
    [
@@ -585,11 +630,236 @@
    ],
    [],
    [],
+   [],
+   [
+    [
+     "Ejemplo Ibérica S.A.",
+     "Empresa",
+     "confirmado",
+     0,
+     20
+    ],
+    [
+     "Pol. Ind. El Olmo",
+     "Dirección",
+     "confirmado",
+     23,
+     40
+    ],
+    [
+     "Calle Inventada, 6 - 8",
+     "Dirección",
+     "confirmado",
+     43,
+     65
+    ],
+    [
+     "08400 Villaejemplo (Barcelona)",
+     "Dirección",
+     "confirmado",
+     68,
+     98
+    ],
+    [
+     "+34 93 123 4567",
+     "Teléfono",
+     "confirmado",
+     101,
+     116
+    ],
+    [
+     "info@ejemplo.es",
+     "Email",
+     "confirmado",
+     119,
+     134
+    ],
+    [
+     "www.ejemplo.com",
+     "Web",
+     "confirmado",
+     137,
+     152
+    ]
+   ],
+   [],
+   [
+    [
+     "Tomo 1234 Libro 5678 Sec 2ª Folio 18 Hoja 12345 Incp. 1ª",
+     "Registro Mercantil + Dirección",
+     "confirmado",
+     0,
+     56
+    ]
+   ],
+   [
+    [
+     "ESB12345674",
+     "CIF + Identificador",
+     "confirmado",
+     7,
+     18
+    ]
+   ],
+   [
+    [
+     "ESB12345674",
+     "CIF",
+     "confirmado",
+     12,
+     23
+    ],
+    [
+     "ES12345678Z",
+     "DNI + Identificador",
+     "confirmado",
+     30,
+     41
+    ]
+   ],
+   [
+    [
+     "Banco Ejemplo, S.A.",
+     "Empresa",
+     "confirmado",
+     0,
+     19
+    ],
+    [
+     "ES60 0049 1500 0512 3456 7892",
+     "IBAN",
+     "confirmado",
+     44,
+     73
+    ]
+   ],
+   [
+    [
+     "93 123 4567 ·",
+     "Teléfono",
+     "confirmado",
+     5,
+     18
+    ],
+    [
+     "931 23 45 67 · móvil 612 345 678 · 0034 612.345.678 · 93-123-45-67",
+     "Teléfono",
+     "confirmado",
+     24,
+     90
+    ]
+   ],
+   [],
+   [],
+   [],
+   [
+    [
+     "Avda. de los Olmos 44",
+     "Dirección",
+     "confirmado",
+     0,
+     21
+    ],
+    [
+     "28850 Torrejón de Ardoz (Madrid)",
+     "Dirección",
+     "confirmado",
+     24,
+     56
+    ]
+   ],
+   [
+    [
+     "C/ Real 1, 3ºA",
+     "Dirección",
+     "confirmado",
+     0,
+     14
+    ],
+    [
+     "Plaza de la Constitución 5",
+     "Dirección",
+     "confirmado",
+     17,
+     43
+    ]
+   ],
+   [
+    [
+     "Polígono Industrial Las Lomas, 12",
+     "Dirección",
+     "confirmado",
+     0,
+     33
+    ]
+   ],
+   [],
+   [
+    [
+     "https://ejemplo.es/contacto",
+     "Web",
+     "confirmado",
+     7,
+     34
+    ],
+    [
+     "www.ejemplo-grupo.co.uk",
+     "Web",
+     "confirmado",
+     37,
+     60
+    ]
+   ],
+   [
+    [
+     "2024-118374",
+     "Identificador",
+     "confirmado",
+     13,
+     24
+    ]
+   ],
+   [
+    [
+     "C/ Mayor 3, 3*B, 28013 Madrid",
+     "Dirección",
+     "confirmado",
+     11,
+     40
+    ]
+   ],
+   [
+    [
+     "ANA",
+     "Nombre",
+     "confirmado",
+     10,
+     13
+    ]
+   ],
+   [],
+   [],
+   [],
    []
   ],
   "medicos_y_centros": [
    [],
-   [],
+   [
+    [
+     "Avda. de los Olmos 44",
+     "Dirección",
+     "confirmado",
+     0,
+     21
+    ],
+    [
+     "28850 Torrejón de Ardoz (Madrid)",
+     "Dirección",
+     "confirmado",
+     24,
+     56
+    ]
+   ],
    [
     [
      "MARTA SÁNCHEZ ITURBE",
@@ -713,8 +983,24 @@
    [],
    [],
    [],
-   [],
-   [],
+   [
+    [
+     "C/ Mayor 3, 3*B, 28013 Madrid",
+     "Dirección",
+     "confirmado",
+     11,
+     40
+    ]
+   ],
+   [
+    [
+     "2024-118374",
+     "Identificador",
+     "confirmado",
+     13,
+     24
+    ]
+   ],
    [
     [
      "X1234567L",
@@ -775,6 +1061,13 @@
     ]
    ],
    [
+    [
+     "+34 612 345 678",
+     "Teléfono",
+     "confirmado",
+     10,
+     25
+    ],
     [
      "0034 912345678",
      "Teléfono",
@@ -1238,6 +1531,13 @@
      "confirmado",
      0,
      36
+    ],
+    [
+     "C/ Real 1",
+     "Dirección",
+     "confirmado",
+     39,
+     48
     ]
    ],
    [
@@ -1251,11 +1551,236 @@
    ],
    [],
    [],
+   [],
+   [
+    [
+     "Ejemplo Ibérica S.A.",
+     "Empresa",
+     "confirmado",
+     0,
+     20
+    ],
+    [
+     "Pol. Ind. El Olmo",
+     "Dirección",
+     "confirmado",
+     23,
+     40
+    ],
+    [
+     "Calle Inventada, 6 - 8",
+     "Dirección",
+     "confirmado",
+     43,
+     65
+    ],
+    [
+     "08400 Villaejemplo (Barcelona)",
+     "Dirección",
+     "confirmado",
+     68,
+     98
+    ],
+    [
+     "+34 93 123 4567",
+     "Teléfono",
+     "confirmado",
+     101,
+     116
+    ],
+    [
+     "info@ejemplo.es",
+     "Email",
+     "confirmado",
+     119,
+     134
+    ],
+    [
+     "www.ejemplo.com",
+     "Web",
+     "confirmado",
+     137,
+     152
+    ]
+   ],
+   [],
+   [
+    [
+     "Tomo 1234 Libro 5678 Sec 2ª Folio 18 Hoja 12345 Incp. 1ª",
+     "Registro Mercantil + Dirección",
+     "confirmado",
+     0,
+     56
+    ]
+   ],
+   [
+    [
+     "ESB12345674",
+     "CIF + Identificador",
+     "confirmado",
+     7,
+     18
+    ]
+   ],
+   [
+    [
+     "ESB12345674",
+     "CIF",
+     "confirmado",
+     12,
+     23
+    ],
+    [
+     "ES12345678Z",
+     "DNI + Identificador",
+     "confirmado",
+     30,
+     41
+    ]
+   ],
+   [
+    [
+     "Banco Ejemplo, S.A.",
+     "Empresa",
+     "confirmado",
+     0,
+     19
+    ],
+    [
+     "ES60 0049 1500 0512 3456 7892",
+     "IBAN",
+     "confirmado",
+     44,
+     73
+    ]
+   ],
+   [
+    [
+     "93 123 4567 ·",
+     "Teléfono",
+     "confirmado",
+     5,
+     18
+    ],
+    [
+     "931 23 45 67 · móvil 612 345 678 · 0034 612.345.678 · 93-123-45-67",
+     "Teléfono",
+     "confirmado",
+     24,
+     90
+    ]
+   ],
+   [],
+   [],
+   [],
+   [
+    [
+     "Avda. de los Olmos 44",
+     "Dirección",
+     "confirmado",
+     0,
+     21
+    ],
+    [
+     "28850 Torrejón de Ardoz (Madrid)",
+     "Dirección",
+     "confirmado",
+     24,
+     56
+    ]
+   ],
+   [
+    [
+     "C/ Real 1, 3ºA",
+     "Dirección",
+     "confirmado",
+     0,
+     14
+    ],
+    [
+     "Plaza de la Constitución 5",
+     "Dirección",
+     "confirmado",
+     17,
+     43
+    ]
+   ],
+   [
+    [
+     "Polígono Industrial Las Lomas, 12",
+     "Dirección",
+     "confirmado",
+     0,
+     33
+    ]
+   ],
+   [],
+   [
+    [
+     "https://ejemplo.es/contacto",
+     "Web",
+     "confirmado",
+     7,
+     34
+    ],
+    [
+     "www.ejemplo-grupo.co.uk",
+     "Web",
+     "confirmado",
+     37,
+     60
+    ]
+   ],
+   [
+    [
+     "2024-118374",
+     "Identificador",
+     "confirmado",
+     13,
+     24
+    ]
+   ],
+   [
+    [
+     "C/ Mayor 3, 3*B, 28013 Madrid",
+     "Dirección",
+     "confirmado",
+     11,
+     40
+    ]
+   ],
+   [
+    [
+     "ANA",
+     "Nombre",
+     "confirmado",
+     10,
+     13
+    ]
+   ],
+   [],
+   [],
+   [],
    []
   ],
   "con_palabras": [
    [],
-   [],
+   [
+    [
+     "Avda. de los Olmos 44",
+     "Dirección",
+     "confirmado",
+     0,
+     21
+    ],
+    [
+     "28850 Torrejón de Ardoz (Madrid)",
+     "Dirección",
+     "confirmado",
+     24,
+     56
+    ]
+   ],
    [
     [
      "MARTA SÁNCHEZ ITURBE",
@@ -1371,8 +1896,24 @@
    [],
    [],
    [],
-   [],
-   [],
+   [
+    [
+     "C/ Mayor 3, 3*B, 28013 Madrid",
+     "Dirección",
+     "confirmado",
+     11,
+     40
+    ]
+   ],
+   [
+    [
+     "2024-118374",
+     "Identificador",
+     "confirmado",
+     13,
+     24
+    ]
+   ],
    [
     [
      "X1234567L",
@@ -1433,6 +1974,13 @@
     ]
    ],
    [
+    [
+     "+34 612 345 678",
+     "Teléfono",
+     "confirmado",
+     10,
+     25
+    ],
     [
      "0034 912345678",
      "Teléfono",
@@ -1878,6 +2426,13 @@
      "confirmado",
      0,
      36
+    ],
+    [
+     "C/ Real 1",
+     "Dirección",
+     "confirmado",
+     39,
+     48
     ]
    ],
    [
@@ -1891,11 +2446,236 @@
    ],
    [],
    [],
+   [],
+   [
+    [
+     "Ejemplo Ibérica S.A.",
+     "Empresa",
+     "confirmado",
+     0,
+     20
+    ],
+    [
+     "Pol. Ind. El Olmo",
+     "Dirección",
+     "confirmado",
+     23,
+     40
+    ],
+    [
+     "Calle Inventada, 6 - 8",
+     "Dirección",
+     "confirmado",
+     43,
+     65
+    ],
+    [
+     "08400 Villaejemplo (Barcelona)",
+     "Dirección",
+     "confirmado",
+     68,
+     98
+    ],
+    [
+     "+34 93 123 4567",
+     "Teléfono",
+     "confirmado",
+     101,
+     116
+    ],
+    [
+     "info@ejemplo.es",
+     "Email",
+     "confirmado",
+     119,
+     134
+    ],
+    [
+     "www.ejemplo.com",
+     "Web",
+     "confirmado",
+     137,
+     152
+    ]
+   ],
+   [],
+   [
+    [
+     "Tomo 1234 Libro 5678 Sec 2ª Folio 18 Hoja 12345 Incp. 1ª",
+     "Registro Mercantil + Dirección",
+     "confirmado",
+     0,
+     56
+    ]
+   ],
+   [
+    [
+     "ESB12345674",
+     "CIF + Identificador",
+     "confirmado",
+     7,
+     18
+    ]
+   ],
+   [
+    [
+     "ESB12345674",
+     "CIF",
+     "confirmado",
+     12,
+     23
+    ],
+    [
+     "ES12345678Z",
+     "DNI + Identificador",
+     "confirmado",
+     30,
+     41
+    ]
+   ],
+   [
+    [
+     "Banco Ejemplo, S.A.",
+     "Empresa",
+     "confirmado",
+     0,
+     19
+    ],
+    [
+     "ES60 0049 1500 0512 3456 7892",
+     "IBAN",
+     "confirmado",
+     44,
+     73
+    ]
+   ],
+   [
+    [
+     "93 123 4567 ·",
+     "Teléfono",
+     "confirmado",
+     5,
+     18
+    ],
+    [
+     "931 23 45 67 · móvil 612 345 678 · 0034 612.345.678 · 93-123-45-67",
+     "Teléfono",
+     "confirmado",
+     24,
+     90
+    ]
+   ],
+   [],
+   [],
+   [],
+   [
+    [
+     "Avda. de los Olmos 44",
+     "Dirección",
+     "confirmado",
+     0,
+     21
+    ],
+    [
+     "28850 Torrejón de Ardoz (Madrid)",
+     "Dirección",
+     "confirmado",
+     24,
+     56
+    ]
+   ],
+   [
+    [
+     "C/ Real 1, 3ºA",
+     "Dirección",
+     "confirmado",
+     0,
+     14
+    ],
+    [
+     "Plaza de la Constitución 5",
+     "Dirección",
+     "confirmado",
+     17,
+     43
+    ]
+   ],
+   [
+    [
+     "Polígono Industrial Las Lomas, 12",
+     "Dirección",
+     "confirmado",
+     0,
+     33
+    ]
+   ],
+   [],
+   [
+    [
+     "https://ejemplo.es/contacto",
+     "Web",
+     "confirmado",
+     7,
+     34
+    ],
+    [
+     "www.ejemplo-grupo.co.uk",
+     "Web",
+     "confirmado",
+     37,
+     60
+    ]
+   ],
+   [
+    [
+     "2024-118374",
+     "Identificador",
+     "confirmado",
+     13,
+     24
+    ]
+   ],
+   [
+    [
+     "C/ Mayor 3, 3*B, 28013 Madrid",
+     "Dirección",
+     "confirmado",
+     11,
+     40
+    ]
+   ],
+   [
+    [
+     "ANA",
+     "Nombre",
+     "confirmado",
+     10,
+     13
+    ]
+   ],
+   [],
+   [],
+   [],
    []
   ],
   "sin_telefono_ni_empresa": [
    [],
-   [],
+   [
+    [
+     "Avda. de los Olmos 44",
+     "Dirección",
+     "confirmado",
+     0,
+     21
+    ],
+    [
+     "28850 Torrejón de Ardoz (Madrid)",
+     "Dirección",
+     "confirmado",
+     24,
+     56
+    ]
+   ],
    [
     [
      "2024-118374",
@@ -1990,8 +2770,24 @@
    [],
    [],
    [],
-   [],
-   [],
+   [
+    [
+     "C/ Mayor 3, 3*B, 28013 Madrid",
+     "Dirección",
+     "confirmado",
+     11,
+     40
+    ]
+   ],
+   [
+    [
+     "2024-118374",
+     "Identificador",
+     "confirmado",
+     13,
+     24
+    ]
+   ],
    [
     [
      "X1234567L",
@@ -2211,6 +3007,180 @@
    [],
    [],
    [],
+   [
+    [
+     "C/ Real 1",
+     "Dirección",
+     "confirmado",
+     39,
+     48
+    ]
+   ],
+   [],
+   [],
+   [],
+   [],
+   [
+    [
+     "Pol. Ind. El Olmo",
+     "Dirección",
+     "confirmado",
+     23,
+     40
+    ],
+    [
+     "Calle Inventada, 6 - 8",
+     "Dirección",
+     "confirmado",
+     43,
+     65
+    ],
+    [
+     "08400 Villaejemplo (Barcelona)",
+     "Dirección",
+     "confirmado",
+     68,
+     98
+    ],
+    [
+     "info@ejemplo.es",
+     "Email",
+     "confirmado",
+     119,
+     134
+    ],
+    [
+     "www.ejemplo.com",
+     "Web",
+     "confirmado",
+     137,
+     152
+    ]
+   ],
+   [],
+   [
+    [
+     "Tomo 1234 Libro 5678 Sec 2ª Folio 18 Hoja 12345 Incp. 1ª",
+     "Registro Mercantil + Dirección",
+     "confirmado",
+     0,
+     56
+    ]
+   ],
+   [
+    [
+     "ESB12345674",
+     "CIF + Identificador",
+     "confirmado",
+     7,
+     18
+    ]
+   ],
+   [
+    [
+     "ESB12345674",
+     "CIF",
+     "confirmado",
+     12,
+     23
+    ],
+    [
+     "ES12345678Z",
+     "DNI + Identificador",
+     "confirmado",
+     30,
+     41
+    ]
+   ],
+   [
+    [
+     "ES60 0049 1500 0512 3456 7892",
+     "IBAN",
+     "confirmado",
+     44,
+     73
+    ]
+   ],
+   [],
+   [],
+   [],
+   [],
+   [
+    [
+     "Avda. de los Olmos 44",
+     "Dirección",
+     "confirmado",
+     0,
+     21
+    ],
+    [
+     "28850 Torrejón de Ardoz (Madrid)",
+     "Dirección",
+     "confirmado",
+     24,
+     56
+    ]
+   ],
+   [
+    [
+     "C/ Real 1, 3ºA",
+     "Dirección",
+     "confirmado",
+     0,
+     14
+    ],
+    [
+     "Plaza de la Constitución 5",
+     "Dirección",
+     "confirmado",
+     17,
+     43
+    ]
+   ],
+   [
+    [
+     "Polígono Industrial Las Lomas, 12",
+     "Dirección",
+     "confirmado",
+     0,
+     33
+    ]
+   ],
+   [],
+   [
+    [
+     "https://ejemplo.es/contacto",
+     "Web",
+     "confirmado",
+     7,
+     34
+    ],
+    [
+     "www.ejemplo-grupo.co.uk",
+     "Web",
+     "confirmado",
+     37,
+     60
+    ]
+   ],
+   [
+    [
+     "2024-118374",
+     "Identificador",
+     "confirmado",
+     13,
+     24
+    ]
+   ],
+   [
+    [
+     "C/ Mayor 3, 3*B, 28013 Madrid",
+     "Dirección",
+     "confirmado",
+     11,
+     40
+    ]
+   ],
    [],
    [],
    [],
@@ -2231,13 +3201,15 @@
   "Reformas Levante",
   "Construcciones Martínez y Hnos",
   "Martínez y Hnos",
-  "TRANSPORTES DEL ESTE"
+  "TRANSPORTES DEL ESTE",
+  "Banco Ejemplo"
  ],
  "comprobar": {
   "nada": [
    "sigue leyéndose algo que se había quitado",
    "vuelve a reconocerse: DNI",
    "vuelve a reconocerse: DNI",
+   "vuelve a reconocerse: DNI",
    "vuelve a reconocerse: Teléfono",
    "vuelve a reconocerse: Teléfono",
    "vuelve a reconocerse: Teléfono",
@@ -2247,6 +3219,16 @@
    "vuelve a reconocerse: Teléfono",
    "vuelve a reconocerse: Teléfono",
    "vuelve a reconocerse: Teléfono",
+   "vuelve a reconocerse: Teléfono",
+   "vuelve a reconocerse: Teléfono",
+   "vuelve a reconocerse: Teléfono",
+   "vuelve a reconocerse: Teléfono",
+   "vuelve a reconocerse: Teléfono",
+   "vuelve a reconocerse: Teléfono",
+   "vuelve a reconocerse: Teléfono",
+   "vuelve a reconocerse: Teléfono",
+   "al releer, el detector encuentra: Dirección",
+   "al releer, el detector encuentra: Dirección",
    "al releer, el detector encuentra: Nombre",
    "al releer, el detector encuentra: Identificador",
    "al releer, el detector encuentra: DNI + Identificador",
@@ -2256,9 +3238,10 @@
    "al releer, el detector encuentra: Colegiado + Identificador",
    "al releer, el detector encuentra: Identificador",
    "al releer, el detector encuentra: Identificador",
+   "al releer, el detector encuentra: Dirección",
+   "al releer, el detector encuentra: Identificador",
    "al releer, el detector encuentra: NIE + Identificador",
    "al releer, el detector encuentra: Pasaporte + Identificador",
-   "al releer, el detector encuentra: Teléfono",
    "al releer, el detector encuentra: Empresa",
    "al releer, el detector encuentra: CIF + Identificador",
    "al releer, el detector encuentra: Empresa",
@@ -2291,12 +3274,30 @@
    "al releer, el detector encuentra: Empresa",
    "al releer, el detector encuentra: Empresa",
    "al releer, el detector encuentra: Empresa",
-   "al releer, el detector encuentra: Empresa"
+   "al releer, el detector encuentra: Dirección",
+   "al releer, el detector encuentra: Empresa",
+   "al releer, el detector encuentra: Empresa",
+   "al releer, el detector encuentra: Dirección",
+   "al releer, el detector encuentra: Dirección",
+   "al releer, el detector encuentra: Dirección",
+   "al releer, el detector encuentra: Registro Mercantil + Dirección",
+   "al releer, el detector encuentra: CIF + Identificador",
+   "al releer, el detector encuentra: DNI + Identificador",
+   "al releer, el detector encuentra: Empresa",
+   "al releer, el detector encuentra: Dirección",
+   "al releer, el detector encuentra: Dirección",
+   "al releer, el detector encuentra: Dirección",
+   "al releer, el detector encuentra: Dirección",
+   "al releer, el detector encuentra: Dirección",
+   "al releer, el detector encuentra: Identificador",
+   "al releer, el detector encuentra: Dirección",
+   "al releer, el detector encuentra: Nombre"
   ],
   "medicos_y_centros": [
    "sigue leyéndose algo que se había quitado",
    "vuelve a reconocerse: DNI",
    "vuelve a reconocerse: DNI",
+   "vuelve a reconocerse: DNI",
    "vuelve a reconocerse: Teléfono",
    "vuelve a reconocerse: Teléfono",
    "vuelve a reconocerse: Teléfono",
@@ -2306,6 +3307,16 @@
    "vuelve a reconocerse: Teléfono",
    "vuelve a reconocerse: Teléfono",
    "vuelve a reconocerse: Teléfono",
+   "vuelve a reconocerse: Teléfono",
+   "vuelve a reconocerse: Teléfono",
+   "vuelve a reconocerse: Teléfono",
+   "vuelve a reconocerse: Teléfono",
+   "vuelve a reconocerse: Teléfono",
+   "vuelve a reconocerse: Teléfono",
+   "vuelve a reconocerse: Teléfono",
+   "vuelve a reconocerse: Teléfono",
+   "al releer, el detector encuentra: Dirección",
+   "al releer, el detector encuentra: Dirección",
    "al releer, el detector encuentra: Nombre",
    "al releer, el detector encuentra: Identificador",
    "al releer, el detector encuentra: DNI + Identificador",
@@ -2317,9 +3328,10 @@
    "al releer, el detector encuentra: Identificador",
    "al releer, el detector encuentra: Identificador",
    "al releer, el detector encuentra: Centro",
+   "al releer, el detector encuentra: Dirección",
+   "al releer, el detector encuentra: Identificador",
    "al releer, el detector encuentra: NIE + Identificador",
    "al releer, el detector encuentra: Pasaporte + Identificador",
-   "al releer, el detector encuentra: Teléfono",
    "al releer, el detector encuentra: Empresa",
    "al releer, el detector encuentra: CIF + Identificador",
    "al releer, el detector encuentra: Empresa",
@@ -2360,12 +3372,30 @@
    "al releer, el detector encuentra: Personal sanitario",
    "al releer, el detector encuentra: Personal sanitario",
    "al releer, el detector encuentra: Empresa",
-   "al releer, el detector encuentra: Empresa"
+   "al releer, el detector encuentra: Dirección",
+   "al releer, el detector encuentra: Empresa",
+   "al releer, el detector encuentra: Empresa",
+   "al releer, el detector encuentra: Dirección",
+   "al releer, el detector encuentra: Dirección",
+   "al releer, el detector encuentra: Dirección",
+   "al releer, el detector encuentra: Registro Mercantil + Dirección",
+   "al releer, el detector encuentra: CIF + Identificador",
+   "al releer, el detector encuentra: DNI + Identificador",
+   "al releer, el detector encuentra: Empresa",
+   "al releer, el detector encuentra: Dirección",
+   "al releer, el detector encuentra: Dirección",
+   "al releer, el detector encuentra: Dirección",
+   "al releer, el detector encuentra: Dirección",
+   "al releer, el detector encuentra: Dirección",
+   "al releer, el detector encuentra: Identificador",
+   "al releer, el detector encuentra: Dirección",
+   "al releer, el detector encuentra: Nombre"
   ],
   "con_palabras": [
    "sigue leyéndose algo que se había quitado",
    "vuelve a reconocerse: DNI",
    "vuelve a reconocerse: DNI",
+   "vuelve a reconocerse: DNI",
    "vuelve a reconocerse: Teléfono",
    "vuelve a reconocerse: Teléfono",
    "vuelve a reconocerse: Teléfono",
@@ -2375,6 +3405,16 @@
    "vuelve a reconocerse: Teléfono",
    "vuelve a reconocerse: Teléfono",
    "vuelve a reconocerse: Teléfono",
+   "vuelve a reconocerse: Teléfono",
+   "vuelve a reconocerse: Teléfono",
+   "vuelve a reconocerse: Teléfono",
+   "vuelve a reconocerse: Teléfono",
+   "vuelve a reconocerse: Teléfono",
+   "vuelve a reconocerse: Teléfono",
+   "vuelve a reconocerse: Teléfono",
+   "vuelve a reconocerse: Teléfono",
+   "al releer, el detector encuentra: Dirección",
+   "al releer, el detector encuentra: Dirección",
    "al releer, el detector encuentra: Nombre + Dato tuyo",
    "al releer, el detector encuentra: Identificador",
    "al releer, el detector encuentra: DNI + Identificador",
@@ -2386,9 +3426,10 @@
    "al releer, el detector encuentra: Personal sanitario + Colegiado + Identificador",
    "al releer, el detector encuentra: Identificador",
    "al releer, el detector encuentra: Identificador",
+   "al releer, el detector encuentra: Dirección",
+   "al releer, el detector encuentra: Identificador",
    "al releer, el detector encuentra: NIE + Identificador",
    "al releer, el detector encuentra: Pasaporte + Identificador",
-   "al releer, el detector encuentra: Teléfono",
    "al releer, el detector encuentra: Empresa + Dato tuyo",
    "al releer, el detector encuentra: CIF + Identificador",
    "al releer, el detector encuentra: Empresa",
@@ -2427,12 +3468,32 @@
    "al releer, el detector encuentra: Dato tuyo",
    "al releer, el detector encuentra: Dato tuyo",
    "al releer, el detector encuentra: Empresa",
-   "al releer, el detector encuentra: Empresa"
+   "al releer, el detector encuentra: Dirección",
+   "al releer, el detector encuentra: Empresa",
+   "al releer, el detector encuentra: Empresa",
+   "al releer, el detector encuentra: Dirección",
+   "al releer, el detector encuentra: Dirección",
+   "al releer, el detector encuentra: Dirección",
+   "al releer, el detector encuentra: Registro Mercantil + Dirección",
+   "al releer, el detector encuentra: CIF + Identificador",
+   "al releer, el detector encuentra: DNI + Identificador",
+   "al releer, el detector encuentra: Empresa",
+   "al releer, el detector encuentra: Dirección",
+   "al releer, el detector encuentra: Dirección",
+   "al releer, el detector encuentra: Dirección",
+   "al releer, el detector encuentra: Dirección",
+   "al releer, el detector encuentra: Dirección",
+   "al releer, el detector encuentra: Identificador",
+   "al releer, el detector encuentra: Dirección",
+   "al releer, el detector encuentra: Nombre"
   ],
   "sin_telefono_ni_empresa": [
    "sigue leyéndose algo que se había quitado",
    "vuelve a reconocerse: DNI",
    "vuelve a reconocerse: DNI",
+   "vuelve a reconocerse: DNI",
+   "al releer, el detector encuentra: Dirección",
+   "al releer, el detector encuentra: Dirección",
    "al releer, el detector encuentra: Identificador",
    "al releer, el detector encuentra: DNI + Identificador",
    "al releer, el detector encuentra: Fecha de nacimiento",
@@ -2440,6 +3501,8 @@
    "al releer, el detector encuentra: Dirección",
    "al releer, el detector encuentra: Colegiado + Identificador",
    "al releer, el detector encuentra: Identificador",
+   "al releer, el detector encuentra: Identificador",
+   "al releer, el detector encuentra: Dirección",
    "al releer, el detector encuentra: Identificador",
    "al releer, el detector encuentra: NIE + Identificador",
    "al releer, el detector encuentra: Pasaporte + Identificador",
@@ -2452,7 +3515,21 @@
    "al releer, el detector encuentra: Dirección",
    "al releer, el detector encuentra: Dirección",
    "al releer, el detector encuentra: Identificador",
-   "al releer, el detector encuentra: Identificador"
+   "al releer, el detector encuentra: Identificador",
+   "al releer, el detector encuentra: Dirección",
+   "al releer, el detector encuentra: Dirección",
+   "al releer, el detector encuentra: Dirección",
+   "al releer, el detector encuentra: Dirección",
+   "al releer, el detector encuentra: Registro Mercantil + Dirección",
+   "al releer, el detector encuentra: CIF + Identificador",
+   "al releer, el detector encuentra: DNI + Identificador",
+   "al releer, el detector encuentra: Dirección",
+   "al releer, el detector encuentra: Dirección",
+   "al releer, el detector encuentra: Dirección",
+   "al releer, el detector encuentra: Dirección",
+   "al releer, el detector encuentra: Dirección",
+   "al releer, el detector encuentra: Identificador",
+   "al releer, el detector encuentra: Dirección"
   ]
  },
  "ajustes": {

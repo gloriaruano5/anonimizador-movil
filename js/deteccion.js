@@ -27,7 +27,11 @@ export function sinTildes(texto) {
 const soloDigitos = (t) => t.replace(/\D/g, "");
 const LETRAS_DNI = "TRWAGMYFPDXBNJZSQVHLCKE";
 
+/** El NIF intracomunitario es el de siempre con «ES» delante (ESB12345674). */
+const sinEs = (texto) => { const t = texto.trim(); return t.slice(0, 2).toUpperCase() === "ES" ? t.slice(2) : t; };
+
 export function dniValido(texto) {
+  texto = sinEs(texto);
   const d = soloDigitos(texto), letras = texto.match(/[A-Za-z]/g) || [];
   if (d.length !== 8 || letras.length !== 1) return false;
   return LETRAS_DNI[Number(d) % 23] === letras[0].toUpperCase();
@@ -54,7 +58,7 @@ export function nassValido(texto) {
 }
 
 export function cifValido(texto) {
-  const limpio = texto.replace(/[^\p{L}\p{N}]/gu, "").toUpperCase();
+  const limpio = sinEs(texto).replace(/[^\p{L}\p{N}]/gu, "").toUpperCase();
   if (limpio.length !== 9 || !/^\d{7}$/.test(limpio.slice(1, 8))) return false;
   const letra = limpio[0], cifras = limpio.slice(1, 8), control = limpio[8];
   let suma = 0;
@@ -70,14 +74,15 @@ export function cifValido(texto) {
 const SOLO_SI_VALIDA = new Set(["CIF"]);
 
 const PATRONES = [
-  ["DNI", `(?<![${P}-])\\d{8}\\s?[-–]?\\s?[A-Za-z](?![${P}-])`, dniValido],
+  ["DNI", `(?<![${P}-])(?:ES)?\\d{8}\\s?[-–]?\\s?[A-Za-z](?![${P}-])`, dniValido],
   ["NIE", `(?<![${P}-])[XYZxyz]\\s?[-–]?\\s?\\d{7}\\s?[-–]?\\s?[A-Za-z](?![${P}-])`, nieValido],
   ["Seguridad Social", `(?<!\\d)\\d{2}[ /-]?\\d{8}[ /-]?\\d{2}(?!\\d)`, nassValido],
   ["Email", `[${P}.+-]+@[${P}-]+\\.[${P}.-]+`, null],
-  ["Teléfono", `(?<!\\d)(?:\\+34|0034)?[ .-]?[6-9]\\d{2}(?:[ .-]?\\d{2}){3}(?!\\d)`, null],
+  ["Teléfono", `(?<!\\d)(?:\\+34|0034)?[ .-]?[6-9](?:[ .-]?\\d){8}(?!\\d)`, null],
   ["IBAN", `(?<![${P}])ES\\d{2}(?:[ -]?\\d{4}){5}(?!\\d)`, null],
   ["Colegiado", `[Cc][Oo][Ll][Ee][Gg][Ii][Aa][Dd][OoAa]\\s*[nN]?[ºoO°]?\\.?\\s*:?\\s*\\d{5,12}`, null],
-  ["CIF", `(?<![${P}-])[ABCDEFGHJKLMNPQRSUVW][ .-]?\\d{7}[ .-]?[0-9A-J](?![${P}-])`, cifValido],
+  ["CIF", `(?<![${P}-])(?:ES)?[ABCDEFGHJKLMNPQRSUVW][ .-]?\\d{7}[ .-]?[0-9A-J](?![${P}-])`, cifValido],
+  ["Web", `(?<![${P}@.-])(?:https?://)?www\\.[${P}-]+(?:\\.[${P}-]+)+(?:/[^\\s|]*)?|https?://[^\\s|]+`, null],
   ["Pasaporte", `(?<![${P}])[A-Z]{2,3}\\d{6}(?![${P}])`, null],
 ].map(([tipo, fuente, validador]) => [tipo, new RegExp(fuente, "gu"), validador]);
 
@@ -123,7 +128,7 @@ export const ETIQUETAS = {
     "c c c", "ccc"],
   "Dirección": ["domicilio", "direccion", "calle", "avenida", "residencia",
     "localidad", "municipio", "poblacion", "codigo postal", "cp"],
-  "Teléfono": ["telefono", "tfno", "tlf", "telf", "movil", "fax"],
+  "Teléfono": ["telefono", "tfno", "tlf", "telf", "tel", "movil", "fax"],
   "Email": ["email", "e-mail", "correo electronico", "correo"],
   "Fecha de nacimiento": ["fecha de nacimiento", "f nacimiento", "fec nacimiento",
     "nacimiento", "fecha nac", "edad y fecha"],
@@ -145,7 +150,14 @@ export const SOLO_CON_DOS_PUNTOS = {
 export const OPCIONALES = new Set(["Personal sanitario", "Centro"]);
 
 const escapar = (t) => t.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
-const comoRegex = (etiqueta) => etiqueta.split(" ").map(escapar).join("[\\s.ºª°/-]*");
+const comoRegex = (etiqueta) => etiqueta.split(" ").map(escapar).join("[\\s.ºª°*/-]*");
+
+// Letras que el lector confunde («Petici6n», «Domici1io»): solo en etiquetas
+// de 5 letras o más, y siempre con sus dos puntos detrás (como en Python).
+const PARECIDAS = { o: "o0ó6", i: "i1lí|", l: "l1i|", e: "e3", s: "s5", b: "b8" };
+const comoRegexLeida = (etiqueta) => etiqueta.replaceAll(" ", "").length < 5 ? comoRegex(etiqueta)
+  : etiqueta.split(" ").map((trozo) => [...trozo].map((c) => PARECIDAS[c] ? `[${escapar(PARECIDAS[c])}]` : escapar(c)).join(""))
+    .join("[\\s.ºª°*/-]*");
 
 // De más larga a más corta, como en Python (y con el mismo orden en empates).
 const TODAS = [
@@ -153,7 +165,7 @@ const TODAS = [
   ...Object.entries(SOLO_CON_DOS_PUNTOS).flatMap(([tipo, lista]) => lista.map((e) => [e, tipo, "\\s*:\\s*"])),
 ].sort((a, b) => b[0].length - a[0].length)
   .map(([etiqueta, tipo, separador]) =>
-    [tipo, new RegExp(`(?<![${P}áéíóúñ])${comoRegex(etiqueta)}${separador}`, "gu")]);
+    [tipo, new RegExp(`(?<![${P}áéíóúñ])${comoRegexLeida(etiqueta)}${separador}`, "gu")]);
 
 export const DESACTIVADO = "sin:";
 export function desactivados(tambienTachar) {
@@ -223,6 +235,35 @@ const EMPRESA = new RegExp(
 function buscarEmpresas(linea) {
   return [...coincidencias(EMPRESA, linea)].map((m) =>
     hallazgo(m[0], "Empresa", CONFIRMADO, m.index, m.index + m[0].length));
+}
+
+// Direcciones sin etiqueta, por su forma (igual que en Python, 03-12-2026).
+const MAYUS = `[A-ZÁÉÍÓÚÜÑ][${P}áéíóúüñÁÉÍÓÚÜÑ'’.-]*`;
+const CONECTOR = "(?:de|del|la|las|los|el|y|i|d')";
+const TIPO_VIA = "(?:C/|Calle|Avda\\.?|Av\\.|Avenida|Plaza|Pza\\.?|Paseo|Pº|Ctra\\.?|Carretera|Camino|Ronda"
+  + "|Travesía|Urb\\.?|Urbanización|Pol\\.?\\s?[Ii]nd\\.?|Polígono(?:\\s+[Ii]ndustrial)?|P\\.\\s?I\\.)";
+const VIA = new RegExp(
+  `(?<![${P}áéíóúñ])${TIPO_VIA}\\s*[${P}áéíóúüñÁÉÍÓÚÜÑ'’.-]+`
+  + `(?:\\s+(?:${CONECTOR}\\s+)*${MAYUS}){0,4}`
+  + "(?:\\s*,?\\s*(?:n[ºo°]\\.?\\s*)?\\d{1,4}[A-Za-z]?(?![\\d])(?:\\s*[-–]\\s*\\d{1,3}(?!\\d))?"
+  + "(?:\\s*,?\\s*\\d+\\s*[ºª]\\s*[A-Za-z]?)?)?"
+  + `(?![${P}áéíóúñ])`, "gu");
+const UNIDADES = "(?:EUR|EUROS?|Euros?|euros?|USD|Uds?\\.?|uds?\\.?|Unidades|unidades|Kg|KG|kg|Km|km|PI|Pl|Ptas)";
+const CODIGO_POSTAL = new RegExp(
+  "(?<![\\d,.])(?:0[1-9]|[1-4]\\d|5[0-2])\\d{3}(?![\\d,.])\\s+"
+  + `(?!${UNIDADES}(?![${P}áéíóúñ]))[A-ZÁÉÍÓÚÜÑ][${P}áéíóúüñÁÉÍÓÚÜÑ'’-]+`
+  + `(?:\\s+(?:${CONECTOR}\\s+)*[A-ZÁÉÍÓÚÜÑ][${P}áéíóúüñÁÉÍÓÚÜÑ'’-]+){0,3}`
+  + "(?:\\s*\\([^)\\n|]{2,30}\\))?", "gu");
+const REGISTRO = new RegExp(
+  `(?<![${P}])tomo\\s*[:.]?\\s*\\d+[^|\\n]{0,60}?(?<![${P}])hoja\\s*[:.]?\\s*[a-z]{0,2}\\s?-?\\s?\\d+`
+  + "(?:\\s*,?\\s*(?:inscripci[oó]n|inscr|insc|incp|ins)\\.?\\s*\\d+\\s*[ªa]?)?", "giu");
+
+function buscarDirecciones(linea) {
+  const hallazgos = [];
+  for (const [expresion, tipo] of [[VIA, "Dirección"], [CODIGO_POSTAL, "Dirección"], [REGISTRO, "Registro Mercantil"]]) {
+    for (const m of coincidencias(expresion, linea)) hallazgos.push(hallazgo(m[0], tipo, CONFIRMADO, m.index, m.index + m[0].length));
+  }
+  return hallazgos;
 }
 
 /** Los nombres de empresa de un documento, sin su forma jurídica, para
@@ -295,6 +336,7 @@ export function analizarLinea(linea, terminosPropios = [], nuncaTocar = [], tamb
     ...buscarPorEtiqueta(linea, ajustes),
     ...buscarIdentificadoresSinDosPuntos(linea),
     ...buscarEmpresas(linea),
+    ...buscarDirecciones(linea),
     ...(ajustes.has("Centro") ? buscarCentros(linea) : []),
   ];
   const apagados = desactivados(ajustes);
@@ -316,14 +358,15 @@ export function analizarLinea(linea, terminosPropios = [], nuncaTocar = [], tamb
 // Igual que CATEGORIAS en configuracion.py: (clave, texto, tipos, opcional).
 export const CATEGORIAS = [
   ["telefonos", "Teléfonos y faxes", ["Teléfono"], false],
-  ["emails", "Correos electrónicos", ["Email"], false],
+  ["emails", "Correos electrónicos y webs", ["Email", "Web"], false],
   ["cuentas", "Cuentas bancarias (IBAN)", ["IBAN"], false],
   ["documentos", "DNI, NIE y pasaportes", ["DNI", "NIE", "Pasaporte"], false],
   ["seguridad_social", "Números de la Seguridad Social", ["Seguridad Social"], false],
-  ["cif", "CIF de empresas", ["CIF"], false],
+  ["cif", "CIF y Registro Mercantil", ["CIF", "Registro Mercantil"], false],
   ["empresas", "Empresas (S.L., S.A., «Proveedor:», «Cliente:»…)", ["Empresa"], false],
-  ["etiquetas", "Lo que va detrás de «Nombre:», «NIF:», «Domicilio:»…",
-    ["Nombre", "Identificador", "Dirección", "Fecha de nacimiento"], false],
+  ["direcciones", "Direcciones y códigos postales", ["Dirección"], false],
+  ["etiquetas", "Lo que va detrás de «Nombre:», «NIF:», «Trabajador:»…",
+    ["Nombre", "Identificador", "Fecha de nacimiento"], false],
   ["medicos", "Médicos (Dr., Dra., nº de colegiado)", ["Personal sanitario", "Colegiado"], true],
   ["centros", "Hospitales y clínicas", ["Centro"], true],
 ];
