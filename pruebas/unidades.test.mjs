@@ -62,3 +62,4 @@ test("el PDF de imágenes está bien formado", () => {
   }
   assert.doesNotMatch(pdf, /\/Info|\/Author|\/Producer/, "sin metadatos");
 });
+

@@ -194,6 +194,12 @@ async function pintarLimpios() {
     if (!c.limpio) {
       const motivo = Object.assign(document.createElement("div"), { className: "motivo", textContent: c.motivo });
       texto.append(motivo);
+      const tipos = queSobrevive(c.avisos || []);
+      if (tipos.length) {
+        texto.append(Object.assign(document.createElement("div"), {
+          className: "motivo", textContent: `Se sigue reconociendo: ${tipos.join(", ")}.`,
+        }));
+      }
     }
     const acciones = document.createElement("div");
     acciones.className = "acciones";
@@ -208,6 +214,30 @@ async function pintarLimpios() {
     li.append(mini, texto, document.createElement("span"), acciones);
     return li;
   }));
+}
+
+/** De los motivos de la comprobación («página 2: al releer, el detector
+ *  encuentra: Teléfono + Dato tuyo») a una lista de tipos que se entienda.
+ *  Solo el TIPO de dato, nunca el dato: la pantalla no enseña lo que no se ha
+ *  podido tapar. */
+export function queSobrevive(avisos) {
+  const nombres = {
+    "Dato tuyo": "una de tus palabras", "Identificador": "un número detrás de una etiqueta",
+    "Nombre": "un nombre detrás de una etiqueta", "Email": "correo", "Web": "web",
+  };
+  const tipos = new Set();
+  for (const aviso of avisos) {
+    const sinPagina = aviso.replace(/^página \d+: /, "");
+    const dosPuntos = sinPagina.match(/: (.+)$/);
+    if (dosPuntos) {
+      for (const tipo of dosPuntos[1].split(" + ")) tipos.add(nombres[tipo] || tipo);
+    } else if (/empresa/.test(sinPagina)) {
+      tipos.add("Empresa");
+    } else {
+      tipos.add("algo que ya se había tachado");
+    }
+  }
+  return [...tipos];
 }
 
 function boton(texto, accion, clase = "") {

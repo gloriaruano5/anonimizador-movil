@@ -53,6 +53,12 @@ with sync_playwright() as p:
     pag.screenshot(path=str(FOTOS / "m2_que_tachar.png"), full_page=True)
     comprobar("Ana Torres" in pag.evaluate("localStorage.getItem('anonimizador.ajustes')"), "las palabras se guardan solas")
 
+    tipos = pag.evaluate("""async () => (await import('./js/app.js')).queSobrevive([
+        'página 1: al releer, el detector encuentra: Teléfono + Dato tuyo', 'vuelve a reconocerse: Teléfono',
+        'se sigue leyendo una palabra de lo que se quitó', 'al releer se reconoce una empresa'])""")
+    comprobar(tipos == ["Teléfono", "una de tus palabras", "algo que ya se había tachado", "Empresa"],
+              f"«Revisar» dice el tipo de dato que sobrevive: {tipos}")
+
     pag.click("#pestana-documentos")
     pag.set_input_files("#elegir", [str(DOCS / "factura.pdf"), str(DOCS / "foto factura.jpg")])
     comprobar(pag.locator("#lista-documentos li").count() == 2, "los dos documentos entran en la lista")

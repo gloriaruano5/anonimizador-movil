@@ -1,7 +1,7 @@
 // Guarda la app entera en el teléfono para que funcione sin conexión.
 // Lo escribe herramientas/hacer_sw.py: no lo toques a mano.
 // No guarda ni ve documentos: solo los archivos de la propia app.
-const VERSION = "f4710e337986";
+const VERSION = "3ef5cbc0cb33";
 const ARCHIVOS = [
   "./",
   "estilos.css",
