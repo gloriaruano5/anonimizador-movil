@@ -258,6 +258,20 @@ const REGISTRO = new RegExp(
   `(?<![${P}])tomo\\s*[:.]?\\s*\\d+[^|\\n]{0,60}?(?<![${P}])hoja\\s*[:.]?\\s*[a-z]{0,2}\\s?-?\\s?\\d+`
   + "(?:\\s*,?\\s*(?:inscripci[oó]n|inscr|insc|incp|ins)\\.?\\s*\\d+\\s*[ªa]?)?", "giu");
 
+// Código Seguro de Verificación (igual que en Python, 11-12-2026): con él se
+// descarga el original sin tachar de la sede electrónica. Se busca en el texto
+// sin tildes ni mayúsculas (mismas posiciones).
+const CODIGO_VERIFICACION = new RegExp(
+  `(?<![${P}])(?:c[o0]digo\\s+seguro\\s+(?:de\\s+)?verificaci[o0ó6]n|c[o0]d(?:igo)?\\.?\\s*(?:de\\s+)?verificaci[o0ó6]n|csv)`
+  + `\\s*(?:\\(\\s*csv\\s*\\))?\\s*[:.]?\\s*((?=[a-z0-9-]*\\d)[a-z0-9][a-z0-9-]{9,60})(?![${P}])`, "dgu");
+
+function buscarCodigosVerificacion(linea) {
+  return [...coincidencias(CODIGO_VERIFICACION, sinTildes(linea))].map((m) => {
+    const [inicio, fin] = m.indices[1];
+    return hallazgo(linea.slice(inicio, fin), "Código de verificación", CONFIRMADO, inicio, fin);
+  });
+}
+
 function buscarDirecciones(linea) {
   const hallazgos = [];
   for (const [expresion, tipo] of [[VIA, "Dirección"], [CODIGO_POSTAL, "Dirección"], [REGISTRO, "Registro Mercantil"]]) {
@@ -337,6 +351,7 @@ export function analizarLinea(linea, terminosPropios = [], nuncaTocar = [], tamb
     ...buscarIdentificadoresSinDosPuntos(linea),
     ...buscarEmpresas(linea),
     ...buscarDirecciones(linea),
+    ...buscarCodigosVerificacion(linea),
     ...(ajustes.has("Centro") ? buscarCentros(linea) : []),
   ];
   const apagados = desactivados(ajustes);
@@ -360,7 +375,8 @@ export const CATEGORIAS = [
   ["telefonos", "Teléfonos y faxes", ["Teléfono"], false],
   ["emails", "Correos electrónicos y webs", ["Email", "Web"], false],
   ["cuentas", "Cuentas bancarias (IBAN)", ["IBAN"], false],
-  ["documentos", "DNI, NIE y pasaportes", ["DNI", "NIE", "Pasaporte"], false],
+  ["documentos", "DNI, NIE, pasaportes y códigos de verificación (CSV)",
+    ["DNI", "NIE", "Pasaporte", "Código de verificación"], false],
   ["seguridad_social", "Números de la Seguridad Social", ["Seguridad Social"], false],
   ["cif", "CIF y Registro Mercantil", ["CIF", "Registro Mercantil"], false],
   ["empresas", "Empresas (S.L., S.A., «Proveedor:», «Cliente:»…)", ["Empresa"], false],

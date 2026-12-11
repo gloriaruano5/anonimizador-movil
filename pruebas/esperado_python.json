@@ -840,6 +840,60 @@
    [],
    [],
    [],
+   [],
+   [
+    [
+     "ABCD1234EFGH5678",
+     "Código de verificación",
+     "confirmado",
+     31,
+     47
+    ]
+   ],
+   [
+    [
+     "XY12ZW34QR56TU78",
+     "Código de verificación",
+     "confirmado",
+     37,
+     53
+    ]
+   ],
+   [
+    [
+     "8K4MN2P7Q9RS3TVW",
+     "Código de verificación",
+     "confirmado",
+     5,
+     21
+    ],
+    [
+     "12AB-34CD-56EF",
+     "Código de verificación",
+     "confirmado",
+     42,
+     56
+    ]
+   ],
+   [
+    [
+     "ABCD1234EFGH5678",
+     "Código de verificación",
+     "confirmado",
+     31,
+     47
+    ]
+   ],
+   [
+    [
+     "ABCD1234EFGH5678",
+     "Código de verificación",
+     "confirmado",
+     23,
+     39
+    ]
+   ],
+   [],
    []
   ],
   "medicos_y_centros": [
@@ -1761,6 +1815,60 @@
    [],
    [],
    [],
+   [],
+   [
+    [
+     "ABCD1234EFGH5678",
+     "Código de verificación",
+     "confirmado",
+     31,
+     47
+    ]
+   ],
+   [
+    [
+     "XY12ZW34QR56TU78",
+     "Código de verificación",
+     "confirmado",
+     37,
+     53
+    ]
+   ],
+   [
+    [
+     "8K4MN2P7Q9RS3TVW",
+     "Código de verificación",
+     "confirmado",
+     5,
+     21
+    ],
+    [
+     "12AB-34CD-56EF",
+     "Código de verificación",
+     "confirmado",
+     42,
+     56
+    ]
+   ],
+   [
+    [
+     "ABCD1234EFGH5678",
+     "Código de verificación",
+     "confirmado",
+     31,
+     47
+    ]
+   ],
+   [
+    [
+     "ABCD1234EFGH5678",
+     "Código de verificación",
+     "confirmado",
+     23,
+     39
+    ]
+   ],
+   [],
    []
   ],
   "con_palabras": [
@@ -2656,6 +2764,60 @@
    [],
    [],
    [],
+   [],
+   [
+    [
+     "ABCD1234EFGH5678",
+     "Código de verificación",
+     "confirmado",
+     31,
+     47
+    ]
+   ],
+   [
+    [
+     "XY12ZW34QR56TU78",
+     "Código de verificación",
+     "confirmado",
+     37,
+     53
+    ]
+   ],
+   [
+    [
+     "8K4MN2P7Q9RS3TVW",
+     "Código de verificación",
+     "confirmado",
+     5,
+     21
+    ],
+    [
+     "12AB-34CD-56EF",
+     "Código de verificación",
+     "confirmado",
+     42,
+     56
+    ]
+   ],
+   [
+    [
+     "ABCD1234EFGH5678",
+     "Código de verificación",
+     "confirmado",
+     31,
+     47
+    ]
+   ],
+   [
+    [
+     "ABCD1234EFGH5678",
+     "Código de verificación",
+     "confirmado",
+     23,
+     39
+    ]
+   ],
+   [],
    []
   ],
   "sin_telefono_ni_empresa": [
@@ -3185,6 +3347,60 @@
    [],
    [],
    [],
+   [],
+   [
+    [
+     "ABCD1234EFGH5678",
+     "Código de verificación",
+     "confirmado",
+     31,
+     47
+    ]
+   ],
+   [
+    [
+     "XY12ZW34QR56TU78",
+     "Código de verificación",
+     "confirmado",
+     37,
+     53
+    ]
+   ],
+   [
+    [
+     "8K4MN2P7Q9RS3TVW",
+     "Código de verificación",
+     "confirmado",
+     5,
+     21
+    ],
+    [
+     "12AB-34CD-56EF",
+     "Código de verificación",
+     "confirmado",
+     42,
+     56
+    ]
+   ],
+   [
+    [
+     "ABCD1234EFGH5678",
+     "Código de verificación",
+     "confirmado",
+     31,
+     47
+    ]
+   ],
+   [
+    [
+     "ABCD1234EFGH5678",
+     "Código de verificación",
+     "confirmado",
+     23,
+     39
+    ]
+   ],
+   [],
    []
   ]
  },
@@ -3291,7 +3507,13 @@
    "al releer, el detector encuentra: Dirección",
    "al releer, el detector encuentra: Identificador",
    "al releer, el detector encuentra: Dirección",
-   "al releer, el detector encuentra: Nombre"
+   "al releer, el detector encuentra: Nombre",
+   "al releer, el detector encuentra: Código de verificación",
+   "al releer, el detector encuentra: Código de verificación",
+   "al releer, el detector encuentra: Código de verificación",
+   "al releer, el detector encuentra: Código de verificación",
+   "al releer, el detector encuentra: Código de verificación",
+   "al releer, el detector encuentra: Código de verificación"
   ],
   "medicos_y_centros": [
    "sigue leyéndose algo que se había quitado",
@@ -3389,7 +3611,13 @@
    "al releer, el detector encuentra: Dirección",
    "al releer, el detector encuentra: Identificador",
    "al releer, el detector encuentra: Dirección",
-   "al releer, el detector encuentra: Nombre"
+   "al releer, el detector encuentra: Nombre",
+   "al releer, el detector encuentra: Código de verificación",
+   "al releer, el detector encuentra: Código de verificación",
+   "al releer, el detector encuentra: Código de verificación",
+   "al releer, el detector encuentra: Código de verificación",
+   "al releer, el detector encuentra: Código de verificación",
+   "al releer, el detector encuentra: Código de verificación"
   ],
   "con_palabras": [
    "sigue leyéndose algo que se había quitado",
@@ -3485,7 +3713,13 @@
    "al releer, el detector encuentra: Dirección",
    "al releer, el detector encuentra: Identificador",
    "al releer, el detector encuentra: Dirección",
-   "al releer, el detector encuentra: Nombre"
+   "al releer, el detector encuentra: Nombre",
+   "al releer, el detector encuentra: Código de verificación",
+   "al releer, el detector encuentra: Código de verificación",
+   "al releer, el detector encuentra: Código de verificación",
+   "al releer, el detector encuentra: Código de verificación",
+   "al releer, el detector encuentra: Código de verificación",
+   "al releer, el detector encuentra: Código de verificación"
   ],
   "sin_telefono_ni_empresa": [
    "sigue leyéndose algo que se había quitado",
@@ -3529,7 +3763,13 @@
    "al releer, el detector encuentra: Dirección",
    "al releer, el detector encuentra: Dirección",
    "al releer, el detector encuentra: Identificador",
-   "al releer, el detector encuentra: Dirección"
+   "al releer, el detector encuentra: Dirección",
+   "al releer, el detector encuentra: Código de verificación",
+   "al releer, el detector encuentra: Código de verificación",
+   "al releer, el detector encuentra: Código de verificación",
+   "al releer, el detector encuentra: Código de verificación",
+   "al releer, el detector encuentra: Código de verificación",
+   "al releer, el detector encuentra: Código de verificación"
   ]
  },
  "ajustes": {
