@@ -125,7 +125,10 @@ export const ETIQUETAS = {
     "n de peticion", "peticion", "n de muestra", "muestra",
     "codigo de barras", "n de colegiado", "colegiado",
     "cif", "c i f", "n i f", "codigo cuenta cotizacion", "codigo de cuenta de cotizacion",
-    "c c c", "ccc"],
+    "c c c", "ccc",
+    "n documento", "n de documento", "numero de documento", "num documento", "n doc",
+    "n referencia", "n de referencia", "numero de referencia",
+    "n acta", "n de acta", "numero de acta", "n justificante", "n de justificante", "justificante"],
   "Dirección": ["domicilio", "direccion", "calle", "avenida", "residencia",
     "localidad", "municipio", "poblacion", "codigo postal", "cp"],
   "Teléfono": ["telefono", "tfno", "tlf", "telf", "tel", "movil", "fax"],
@@ -272,6 +275,21 @@ function buscarCodigosVerificacion(linea) {
   });
 }
 
+// Al lado del NIF (igual que en Python, 11-12-2026): el número del documento
+// del pie de un acta. En una línea con NIF, DNI o CIF, cualquier código de 8
+// caracteres o más con 6 cifras como mínimo; ni fechas ni importes.
+const CODIGO_LARGO = new RegExp(`(?<![${P}.,/-])[A-Za-z0-9][A-Za-z0-9/-]{7,39}(?![${P}.,/-])`, "gu");
+const FECHA = /^\d{1,2}[/-]\d{1,2}[/-]\d{2,4}$/;
+const DE_UNA_PERSONA_O_EMPRESA = new Set(["DNI", "NIE", "CIF"]);
+
+function codigosJuntoAlNif(linea, hallazgos) {
+  if (!hallazgos.some((h) => h.tipo.split(" + ").some((t) => DE_UNA_PERSONA_O_EMPRESA.has(t)))) return [];
+  return [...coincidencias(CODIGO_LARGO, linea)]
+    .filter((m) => (m[0].match(/\d/g) || []).length >= 6 && !FECHA.test(m[0])
+      && !hallazgos.some((h) => h.inicio < m.index + m[0].length && m.index < h.fin))
+    .map((m) => hallazgo(m[0], "Identificador", PROBABLE, m.index, m.index + m[0].length));
+}
+
 function buscarDirecciones(linea) {
   const hallazgos = [];
   for (const [expresion, tipo] of [[VIA, "Dirección"], [CODIGO_POSTAL, "Dirección"], [REGISTRO, "Registro Mercantil"]]) {
@@ -356,6 +374,7 @@ export function analizarLinea(linea, terminosPropios = [], nuncaTocar = [], tamb
   ];
   const apagados = desactivados(ajustes);
   hallazgos = hallazgos.filter((h) => !apagados.has(h.tipo));
+  if (!apagados.has("Identificador")) hallazgos.push(...codigosJuntoAlNif(linea, hallazgos));
   hallazgos.push(...buscarTerminosPropios(linea, terminosPropios || []));
 
   const recortados = hallazgos.map((h) => {

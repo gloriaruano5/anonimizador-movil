@@ -112,3 +112,9 @@ Codigo Seguro de Verificaci6n: ABCD1234EFGH5678
 Documento firmado. CSV ABCD1234EFGH5678 en la sede
 Exportar en CSV de datos · CSV: documentos varios
 El código de verificación es el que aparece abajo
+NIF: 12345678Z   Nº Documento: A0212345678901
+NIF 12345678Z    2026ABC1234567890   Página 3 de 57
+NIF: 12345678Z  Fecha: 10/12/2026  Importe 12.345,67
+Número de documento: 20261234567 · Nº de Referencia: 202612345678X · Justificante: 1234567890123
+Página 3 de 57   Ref. interna 12345678 · Lote 12345678 de Palé europeo
+CIF: B12345674  Factura nº 2026-118 · NIE X1234567L 2026/12345-B
